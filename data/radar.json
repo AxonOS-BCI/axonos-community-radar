@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "generated_at": "2026-12-20T21:33:37+00:00",
-  "snapshot_at": "2026-12-20T18:00:00+00:00",
+  "generated_at": "2026-12-21T05:33:52+00:00",
+  "snapshot_at": "2026-12-21T00:00:00+00:00",
   "source": "GitHub topic search (public)",
   "criteria": "Public, non-archived, non-fork repositories that clear the BCI Relevance Engine (v7): a scored, auditable gate that keeps a repo only when the weight of BCI-specific evidence — acquisition modality, field standard, named hardware, explicit BCI topic or paradigm — exceeds generic-ML signals. Each kept repo carries its signed evidence ledger. Ranked by recency and stars.",
   "brs": {
@@ -67,13 +67,13 @@
   },
   "counts": {
     "total": 120,
-    "active_30d": 105,
-    "new": 4,
+    "active_30d": 104,
+    "new": 5,
     "rising": 5,
     "falling": 1,
-    "community_active_30d": 115,
+    "community_active_30d": 113,
     "builders": 10,
-    "health_strong": 31,
+    "health_strong": 32,
     "interop_tagged": 38,
     "foundation_checked": 120,
     "health_median": 68
@@ -109,7 +109,7 @@
       "zero-copy"
     ],
     "repositories_seen": 3471,
-    "repositories_unreachable": 709706,
+    "repositories_unreachable": 710432,
     "note": "GitHub search returns at most 1000 results per query. A saturated topic holds more matches than the API will page through, so repositories_unreachable is a count of what exists and was not read — not an estimate."
   },
   "ecosystem": {
@@ -175,10 +175,10 @@
         "modality": "EEG",
         "cells": [
           14,
-          6,
+          7,
           12,
-          28,
-          12
+          26,
+          13
         ],
         "total": 72
       },
@@ -196,13 +196,13 @@
       {
         "modality": "EMG",
         "cells": [
-          9,
+          8,
           2,
           2,
-          4,
+          3,
           4
         ],
-        "total": 21
+        "total": 19
       },
       {
         "modality": "fNIRS",
@@ -210,10 +210,10 @@
           0,
           0,
           0,
-          4,
+          3,
           0
         ],
-        "total": 4
+        "total": 3
       },
       {
         "modality": "MEG",
@@ -221,10 +221,10 @@
           0,
           2,
           3,
-          7,
+          6,
           1
         ],
-        "total": 13
+        "total": 12
       },
       {
         "modality": "EOG",
@@ -251,10 +251,10 @@
     ],
     "stage_totals": [
       23,
-      8,
-      14,
-      43,
-      18
+      9,
+      15,
+      41,
+      19
     ],
     "n_projects": 120
   },
@@ -262,11 +262,12 @@
     "standards": [
       {
         "standard": "FIF/MNE",
-        "count": 8,
+        "count": 9,
         "repos": [
           "CheickDiakite-yikes/neurodecodekit",
           "OHBA-analysis/osl-dynamics",
           "cbrnr/kymo",
+          "emanueldellipaoli01-a11y/eeg-preprocessing-forensics",
           "mne-tools/mne-cpp",
           "mne-tools/mne-denoise",
           "mne-tools/mne-python",
@@ -276,8 +277,9 @@
       },
       {
         "standard": "LSL",
-        "count": 7,
+        "count": 8,
         "repos": [
+          "Carlos-abudpalacios/P300_speller",
           "SharpLSL/SharpLSL",
           "embeddedos-org/eNI",
           "enkhbold470/bci-mcp",
@@ -289,11 +291,10 @@
       },
       {
         "standard": "BIDS",
-        "count": 5,
+        "count": 4,
         "repos": [
           "CheickDiakite-yikes/neurodecodekit",
           "brainlife/ezbids",
-          "eegdash/EEGDash",
           "fieldtrip/fieldtrip",
           "stanczykwyatt/brainhound"
         ]
@@ -354,10 +355,164 @@
       }
     ],
     "n_standards": 9,
-    "n_repos_with_standards": 29,
-    "interop_edges": 77
+    "n_repos_with_standards": 30,
+    "interop_edges": 88
   },
   "projects": [
+    {
+      "full_name": "AxonOS-BCI/axonos-community-radar",
+      "html_url": "https://github.com/AxonOS-BCI/axonos-community-radar",
+      "description": "AxonOS Radar — a living, auto-updated map of the open brain-computer-interface field. An AxonOS community project.",
+      "stars": 7,
+      "forks": 0,
+      "language": "HTML",
+      "pushed_at": "2026-12-20T21:39:08Z",
+      "updated_at": "2026-12-17T11:11:45Z",
+      "topics": [
+        "axonos",
+        "bci",
+        "brain-computer-interface",
+        "community",
+        "ecosystem",
+        "eeg",
+        "neurotech",
+        "neurotechnology",
+        "open-source",
+        "radar"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 78,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (bci, brain-computer)",
+          "terms": 3
+        },
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 0,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-07-05T06:00:00+00:00",
+      "is_new": false,
+      "_score": 32.423,
+      "enriched": true,
+      "contributors": 3,
+      "releases_count": 85,
+      "total_downloads": 14,
+      "latest_release_tag": "v16.14.0",
+      "latest_release_at": "2026-10-07T17:57:22Z",
+      "commits_52w": 6584,
+      "activity_spark": [
+        200,
+        239,
+        251,
+        210,
+        189,
+        193,
+        154,
+        157,
+        114,
+        114,
+        162,
+        33
+      ],
+      "funding_platforms": [
+        "custom"
+      ],
+      "funding_url": "https://axonos-bci.github.io/axonos-community-radar/support.html",
+      "watchers": 2,
+      "size_kb": 42337,
+      "open_issues": 4,
+      "homepage": "https://axonos-bci.github.io/axonos-community-radar/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 85,
+        "citation": true,
+        "security_policy": true,
+        "ci": true,
+        "count": 7
+      },
+      "ecosystem": true,
+      "ecosystem_role": "This radar",
+      "ecosystem_note": "The instrument you are looking at: a live map of the open BCI field.",
+      "ecosystem_group": "AxonOS",
+      "signals": {
+        "overall": 82,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 100,
+        "adoption": 44,
+        "team": 55,
+        "docs": 100
+      },
+      "owner": "AxonOS-BCI",
+      "repo": "axonos-community-radar",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface, neurotech).",
+      "matched_topics": [
+        "bci",
+        "brain-computer-interface",
+        "eeg",
+        "neurotech",
+        "neurotechnology"
+      ],
+      "matched_keywords": [
+        "bci",
+        "brain-computer",
+        "eeg",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": 1,
+      "stars_delta_30d": 1,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
     {
       "full_name": "AxonOS-org/axonos-kernel",
       "html_url": "https://github.com/AxonOS-org/axonos-kernel",
@@ -632,145 +787,6 @@
         "protocol": 0.34,
         "privacy": 0.34,
         "runtime": 1.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "AxonOS-BCI/axonos-community-radar",
-      "html_url": "https://github.com/AxonOS-BCI/axonos-community-radar",
-      "description": "AxonOS Radar — a living, auto-updated map of the open brain-computer-interface field. An AxonOS community project.",
-      "stars": 7,
-      "forks": 0,
-      "language": "HTML",
-      "pushed_at": "2026-12-20T17:24:26Z",
-      "updated_at": "2026-12-17T11:11:45Z",
-      "topics": [
-        "axonos",
-        "bci",
-        "brain-computer-interface",
-        "community",
-        "ecosystem",
-        "eeg",
-        "neurotech",
-        "neurotechnology",
-        "open-source",
-        "radar"
-      ],
-      "license": "MIT",
-      "has_license": true,
-      "brs": 78,
-      "relevance_tier": "L4_EXPLICIT_BCI",
-      "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (bci, brain-computer)",
-          "terms": 3
-        },
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": []
-      },
-      "days_since_push": 0,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-07-05T06:00:00+00:00",
-      "is_new": false,
-      "_score": 20.878,
-      "enriched": true,
-      "contributors": 3,
-      "releases_count": 85,
-      "total_downloads": 13,
-      "latest_release_tag": "v16.14.0",
-      "latest_release_at": "2026-10-07T17:57:22Z",
-      "activity_pending": true,
-      "funding_platforms": [
-        "custom"
-      ],
-      "funding_url": "https://axonos-bci.github.io/axonos-community-radar/support.html",
-      "watchers": 2,
-      "size_kb": 42068,
-      "open_issues": 4,
-      "homepage": "https://axonos-bci.github.io/axonos-community-radar/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": true,
-        "health_pct": 85,
-        "citation": true,
-        "security_policy": true,
-        "ci": true,
-        "count": 7
-      },
-      "ecosystem": true,
-      "ecosystem_role": "This radar",
-      "ecosystem_note": "The instrument you are looking at: a live map of the open BCI field.",
-      "ecosystem_group": "AxonOS",
-      "signals": {
-        "overall": 77,
-        "basis": "partial",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "adoption": 44,
-        "team": 55,
-        "docs": 100
-      },
-      "owner": "AxonOS-BCI",
-      "repo": "axonos-community-radar",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface, neurotech).",
-      "matched_topics": [
-        "bci",
-        "brain-computer-interface",
-        "eeg",
-        "neurotech",
-        "neurotechnology"
-      ],
-      "matched_keywords": [
-        "bci",
-        "brain-computer",
-        "eeg",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": true
-      },
-      "stars_delta_7d": 1,
-      "stars_delta_30d": 1,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
         "sdk": 0.0
       },
       "interop": []
@@ -1165,11 +1181,11 @@
       "full_name": "brainflow-dev/brainflow",
       "html_url": "https://github.com/brainflow-dev/brainflow",
       "description": "BrainFlow is a library intended to obtain, parse and analyze EEG, EMG, ECG and other kinds of data from biosensors",
-      "stars": 1817,
+      "stars": 1818,
       "forks": 422,
       "language": "C++",
       "pushed_at": "2026-12-10T20:53:25Z",
-      "updated_at": "2026-12-20T13:20:51Z",
+      "updated_at": "2026-12-21T00:52:30Z",
       "topics": [
         "bci",
         "biosensor",
@@ -1222,17 +1238,17 @@
           "BrainFlow"
         ]
       },
-      "days_since_push": 9,
+      "days_since_push": 10,
       "active": true,
       "community_active": true,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 93.896,
+      "_score": 93.398,
       "enriched": true,
       "contributors": 73,
       "releases_count": 100,
-      "total_downloads": 306673,
+      "total_downloads": 306675,
       "latest_release_tag": "5.23.0",
       "latest_release_at": "2026-09-26T09:04:30Z",
       "commits_52w": 89,
@@ -1311,8 +1327,8 @@
         "unclear_license": true,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 2,
-      "stars_delta_30d": 21,
+      "stars_delta_7d": 3,
+      "stars_delta_30d": 22,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -1325,166 +1341,6 @@
       },
       "interop": [
         "brainflow"
-      ]
-    },
-    {
-      "full_name": "mne-tools/mne-python",
-      "html_url": "https://github.com/mne-tools/mne-python",
-      "description": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python",
-      "stars": 3644,
-      "forks": 1694,
-      "language": "Python",
-      "pushed_at": "2026-12-19T00:53:29Z",
-      "updated_at": "2026-12-20T00:21:06Z",
-      "topics": [
-        "ecog",
-        "eeg",
-        "electrocorticography",
-        "electroencephalography",
-        "machine-learning",
-        "magnetoencephalography",
-        "meg",
-        "neuroimaging",
-        "neuroscience",
-        "python",
-        "statistics",
-        "visualization"
-      ],
-      "license": "BSD-3-Clause",
-      "has_license": true,
-      "brs": 72,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (ECoG, EEG, MEG)",
-          "terms": 3
-        },
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (FIF/MNE)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "ECoG",
-          "EEG",
-          "MEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": [
-          "FIF/MNE"
-        ]
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-06-25T12:00:00+00:00",
-      "is_new": false,
-      "_score": 91.105,
-      "enriched": true,
-      "contributors": 496,
-      "releases_count": 67,
-      "total_downloads": 0,
-      "latest_release_tag": "v1.13.2",
-      "latest_release_at": "2026-09-11T16:34:07Z",
-      "commits_52w": 1167,
-      "activity_spark": [
-        30,
-        22,
-        28,
-        16,
-        29,
-        19,
-        32,
-        19,
-        45,
-        28,
-        52,
-        0
-      ],
-      "funding_platforms": [
-        "open_collective"
-      ],
-      "funding_url": "https://opencollective.com/mne-python",
-      "watchers": 84,
-      "size_kb": 175640,
-      "open_issues": 646,
-      "homepage": "https://mne.tools",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": true,
-        "health_pct": 100,
-        "citation": true,
-        "security_policy": true,
-        "ci": true,
-        "count": 7
-      },
-      "signals": {
-        "overall": 96,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 100,
-        "adoption": 80,
-        "team": 100,
-        "docs": 100
-      },
-      "owner": "mne-tools",
-      "repo": "mne-python",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (ecog, eeg).",
-      "matched_topics": [
-        "ecog",
-        "eeg",
-        "electroencephalography",
-        "machine-learning",
-        "meg",
-        "neuroscience"
-      ],
-      "matched_keywords": [
-        "ecog",
-        "eeg",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 10,
-      "stars_delta_30d": 31,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": [
-        "mne"
       ]
     },
     {
@@ -1694,11 +1550,11 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-10T12:00:00+00:00",
       "is_new": false,
-      "_score": 87.355,
+      "_score": 87.358,
       "enriched": true,
       "contributors": 44,
       "releases_count": 21,
-      "total_downloads": 60496,
+      "total_downloads": 60661,
       "latest_release_tag": "sdl_artifacts",
       "latest_release_at": "2026-12-14T17:58:38Z",
       "commits_52w": 4042,
@@ -1793,10 +1649,10 @@
       "html_url": "https://github.com/BasedHardware/omi",
       "description": "AI that sees your screen, listens to your conversations and tells you what to do",
       "stars": 14213,
-      "forks": 2757,
+      "forks": 2756,
       "language": "Python",
-      "pushed_at": "2026-12-20T21:32:45Z",
-      "updated_at": "2026-12-20T16:47:40Z",
+      "pushed_at": "2026-12-21T05:33:48Z",
+      "updated_at": "2026-12-21T00:35:24Z",
       "topics": [
         "ai",
         "app",
@@ -1837,14 +1693,14 @@
       "category": "Other",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 87.009,
+      "_score": 87.014,
       "enriched": true,
       "contributors": 518,
       "releases_count": 100,
-      "total_downloads": 50705,
+      "total_downloads": 50818,
       "latest_release_tag": "Omi_CV1_v3.0.26",
       "latest_release_at": "2026-12-07T21:39:30Z",
-      "commits_52w": 68427,
+      "commits_52w": 68548,
       "activity_spark": [
         1372,
         1329,
@@ -1856,14 +1712,14 @@
         2688,
         3690,
         3804,
-        5473,
-        325
+        5493,
+        426
       ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 88,
-      "size_kb": 3199139,
-      "open_issues": 1587,
+      "watchers": 87,
+      "size_kb": 3220566,
+      "open_issues": 1597,
       "homepage": "https://omi.me",
       "archived": false,
       "disabled": false,
@@ -1912,7 +1768,7 @@
         "no_recent_activity": true
       },
       "stars_delta_7d": 40,
-      "stars_delta_30d": 216,
+      "stars_delta_30d": 214,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -2083,7 +1939,7 @@
       "html_url": "https://github.com/sccn/liblsl",
       "description": "C++ lsl library for multi-modal time-synched data transmission over the local network",
       "stars": 187,
-      "forks": 96,
+      "forks": 97,
       "language": "C++",
       "pushed_at": "2026-12-12T06:01:08Z",
       "updated_at": "2026-12-03T18:51:42Z",
@@ -2126,11 +1982,11 @@
       "category": "Protocols & OS",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 83.38,
+      "_score": 83.381,
       "enriched": true,
       "contributors": 35,
       "releases_count": 42,
-      "total_downloads": 145762,
+      "total_downloads": 145800,
       "latest_release_tag": "v1.18.0.b11",
       "latest_release_at": "2026-12-12T06:01:09Z",
       "commits_52w": 202,
@@ -2152,7 +2008,7 @@
       "funding_url": "",
       "watchers": 10,
       "size_kb": 17824,
-      "open_issues": 20,
+      "open_issues": 23,
       "homepage": "",
       "archived": false,
       "disabled": false,
@@ -2219,11 +2075,11 @@
       "full_name": "NeuroSkill-com/skill",
       "html_url": "https://github.com/NeuroSkill-com/skill",
       "description": "NeuroSkill™ — State of Mind Brain-Computer Interface system",
-      "stars": 110,
+      "stars": 111,
       "forks": 24,
       "language": "Rust",
       "pushed_at": "2026-12-15T03:46:43Z",
-      "updated_at": "2026-12-16T09:18:13Z",
+      "updated_at": "2026-12-21T04:37:47Z",
       "topics": [
         "agent",
         "ai",
@@ -2265,11 +2121,11 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 83.24,
+      "_score": 83.28,
       "enriched": true,
       "contributors": 6,
       "releases_count": 100,
-      "total_downloads": 220411,
+      "total_downloads": 220490,
       "latest_release_tag": "v0.1.4-rc.4",
       "latest_release_at": "2026-12-09T00:07:52Z",
       "commits_52w": 1959,
@@ -2343,8 +2199,8 @@
         "unclear_license": false,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 1,
-      "stars_delta_30d": 3,
+      "stars_delta_7d": 2,
+      "stars_delta_30d": 4,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -2654,7 +2510,7 @@
       "html_url": "https://github.com/pyRiemann/pyRiemann",
       "description": "Machine learning for multivariate data through the Riemannian geometry of positive definite matrices in Python",
       "stars": 788,
-      "forks": 203,
+      "forks": 204,
       "language": "Python",
       "pushed_at": "2026-12-19T17:50:48Z",
       "updated_at": "2026-12-20T16:24:20Z",
@@ -2733,7 +2589,7 @@
       "funding_url": "",
       "watchers": 24,
       "size_kb": 2378,
-      "open_issues": 14,
+      "open_issues": 16,
       "homepage": "https://pyriemann.readthedocs.io",
       "archived": false,
       "disabled": false,
@@ -2838,13 +2694,13 @@
         "signal_chain": [],
         "standards": []
       },
-      "days_since_push": 3,
+      "days_since_push": 4,
       "active": true,
       "community_active": true,
       "category": "Other",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 73.242,
+      "_score": 72.742,
       "enriched": true,
       "contributors": 50,
       "releases_count": 26,
@@ -2990,7 +2846,7 @@
       "enriched": true,
       "contributors": 82,
       "releases_count": 90,
-      "total_downloads": 358971,
+      "total_downloads": 359010,
       "latest_release_tag": "v2.21.3",
       "latest_release_at": "2026-02-15T04:05:48Z",
       "commits_52w": 9,
@@ -3060,6 +2916,144 @@
       },
       "stars_delta_7d": 1,
       "stars_delta_30d": 3,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
+      "full_name": "trendscenter/gift",
+      "html_url": "https://github.com/trendscenter/gift",
+      "description": "Group ICA/IVA software (MATLAB)",
+      "stars": 117,
+      "forks": 50,
+      "language": "MATLAB",
+      "pushed_at": "2026-12-19T20:05:28Z",
+      "updated_at": "2026-12-03T03:10:54Z",
+      "topics": [
+        "analyze",
+        "eeg",
+        "fmri",
+        "gifttoolbox",
+        "group-analysis",
+        "group-pca",
+        "ica",
+        "iva",
+        "matlab",
+        "nifti-1",
+        "nifti-2",
+        "nifti-gz"
+      ],
+      "license": null,
+      "has_license": false,
+      "brs": 40,
+      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Preprocessing"
+        ],
+        "standards": []
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 70.136,
+      "enriched": true,
+      "contributors": 13,
+      "releases_count": 5,
+      "total_downloads": 242,
+      "latest_release_tag": "v4.0.6.0",
+      "latest_release_at": "2025-05-15T20:59:19Z",
+      "commits_52w": 167,
+      "activity_spark": [
+        7,
+        0,
+        2,
+        2,
+        1,
+        4,
+        9,
+        0,
+        10,
+        1,
+        1,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 8,
+      "size_kb": 682884,
+      "open_issues": 17,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": false,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 25,
+        "citation": false,
+        "security_policy": false,
+        "ci": false,
+        "count": 1
+      },
+      "signals": {
+        "overall": 70,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 89,
+        "adoption": 63,
+        "team": 85,
+        "docs": 40
+      },
+      "owner": "trendscenter",
+      "repo": "gift",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
+      "matched_topics": [
+        "eeg"
+      ],
+      "matched_keywords": [
+        "eeg"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": true,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 4,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -3370,139 +3364,6 @@
       "interop": []
     },
     {
-      "full_name": "Eelbrain/Eelbrain",
-      "html_url": "https://github.com/Eelbrain/Eelbrain",
-      "description": "",
-      "stars": 89,
-      "forks": 45,
-      "language": "Python",
-      "pushed_at": "2026-12-19T12:20:03Z",
-      "updated_at": "2026-12-14T00:17:14Z",
-      "topics": [
-        "anova",
-        "eeg",
-        "mass-univariate-analysis",
-        "meg",
-        "python",
-        "statistics",
-        "t-test"
-      ],
-      "license": "NOASSERTION",
-      "has_license": false,
-      "brs": 46,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG, MEG)",
-          "terms": 2
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG",
-          "MEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 67.376,
-      "enriched": true,
-      "contributors": 32,
-      "releases_count": 30,
-      "total_downloads": 0,
-      "latest_release_tag": "v0.43.0b6",
-      "latest_release_at": "2026-11-23T10:20:04Z",
-      "commits_52w": 121,
-      "activity_spark": [
-        5,
-        0,
-        6,
-        14,
-        6,
-        2,
-        5,
-        5,
-        4,
-        8,
-        8,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 4,
-      "size_kb": 24765,
-      "open_issues": 14,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 25,
-        "citation": false,
-        "security_policy": false,
-        "ci": true,
-        "count": 3
-      },
-      "signals": {
-        "overall": 66,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 83,
-        "adoption": 59,
-        "team": 100,
-        "docs": 0
-      },
-      "owner": "Eelbrain",
-      "repo": "Eelbrain",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg, meg).",
-      "matched_topics": [
-        "eeg",
-        "meg"
-      ],
-      "matched_keywords": [
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": true,
-        "missing_license": false,
-        "unclear_license": true,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 1,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
       "full_name": "brainlife/ezbids",
       "html_url": "https://github.com/brainlife/ezbids",
       "description": "Neuroscience data to BIDS, from instruments to shared datasets: neurophysiology (EEG, MEG, iEEG, NIRS, EMG), neuroimaging (MRI, PET) and microscopy (OME-Zarr), with a local AI importer that de-identifies data on your computer.",
@@ -3556,13 +3417,13 @@
           "BIDS"
         ]
       },
-      "days_since_push": 2,
+      "days_since_push": 3,
       "active": true,
       "community_active": true,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-11-24T18:00:00+00:00",
       "is_new": false,
-      "_score": 66.986,
+      "_score": 66.486,
       "enriched": true,
       "contributors": 22,
       "releases_count": 5,
@@ -3651,163 +3512,6 @@
         "privacy": 0.0,
         "runtime": 0.0,
         "sdk": 0.0
-      },
-      "interop": [
-        "bids"
-      ]
-    },
-    {
-      "full_name": "eegdash/EEGDash",
-      "html_url": "https://github.com/eegdash/EEGDash",
-      "description": "EEG-DaSh: an open data, tool, and compute resource. a Python library and catalog for 700+ BIDS-first EEG, MEG, fNIRS, EMG, and iEEG datasets, ML-ready via PyTorch",
-      "stars": 98,
-      "forks": 15,
-      "language": "Python",
-      "pushed_at": "2026-12-19T04:15:08Z",
-      "updated_at": "2026-12-20T00:04:28Z",
-      "topics": [
-        "aws",
-        "aws-s3",
-        "data-sharing",
-        "deep-learning",
-        "eeg",
-        "eeg-signals",
-        "electroencephalography",
-        "fair-principles",
-        "machine-learning",
-        "magnetoencephalography",
-        "meg",
-        "nemar"
-      ],
-      "license": "BSD-3-Clause",
-      "has_license": true,
-      "brs": 73,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG, EMG, MEG)",
-          "terms": 4
-        },
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (BIDS)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG",
-          "EMG",
-          "MEG",
-          "fNIRS"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": [
-          "BIDS"
-        ]
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 65.744,
-      "enriched": true,
-      "contributors": 19,
-      "releases_count": 11,
-      "total_downloads": 0,
-      "latest_release_tag": "v0.9.1",
-      "latest_release_at": "2026-09-10T20:39:39Z",
-      "commits_52w": 392,
-      "activity_spark": [
-        7,
-        20,
-        47,
-        2,
-        14,
-        3,
-        7,
-        2,
-        10,
-        7,
-        8,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 4,
-      "size_kb": 18517,
-      "open_issues": 62,
-      "homepage": "http://eegdash.org/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": false,
-        "health_pct": 50,
-        "citation": true,
-        "security_policy": false,
-        "ci": true,
-        "count": 5
-      },
-      "signals": {
-        "overall": 90,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 100,
-        "adoption": 60,
-        "team": 85,
-        "docs": 100
-      },
-      "owner": "eegdash",
-      "repo": "EEGDash",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg, electroencephalography).",
-      "matched_topics": [
-        "deep-learning",
-        "eeg",
-        "electroencephalography",
-        "machine-learning",
-        "meg"
-      ],
-      "matched_keywords": [
-        "eeg",
-        "emg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 2,
-      "stars_delta_30d": 5,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.34
       },
       "interop": [
         "bids"
@@ -3959,11 +3663,11 @@
       "full_name": "analyticalmonk/awesome-neuroscience",
       "html_url": "https://github.com/analyticalmonk/awesome-neuroscience",
       "description": "A curated list of awesome neuroscience libraries, software and any content related to the domain.",
-      "stars": 1760,
+      "stars": 1761,
       "forks": 195,
       "language": "",
       "pushed_at": "2026-12-09T10:51:39Z",
-      "updated_at": "2026-12-20T00:22:13Z",
+      "updated_at": "2026-12-20T21:44:45Z",
       "topics": [
         "awesome",
         "awesome-list",
@@ -4006,7 +3710,7 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-03T06:00:00+00:00",
       "is_new": false,
-      "_score": 65.073,
+      "_score": 65.075,
       "enriched": true,
       "contributors": 18,
       "releases_count": 0,
@@ -4081,8 +3785,8 @@
         "unclear_license": false,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 5,
-      "stars_delta_30d": 16,
+      "stars_delta_7d": 6,
+      "stars_delta_30d": 15,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -4818,14 +4522,174 @@
       "interop": []
     },
     {
+      "full_name": "mne-tools/mne-python",
+      "html_url": "https://github.com/mne-tools/mne-python",
+      "description": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python",
+      "stars": 3644,
+      "forks": 1694,
+      "language": "Python",
+      "pushed_at": "2026-12-21T05:28:13Z",
+      "updated_at": "2026-12-20T00:21:06Z",
+      "topics": [
+        "ecog",
+        "eeg",
+        "electrocorticography",
+        "electroencephalography",
+        "machine-learning",
+        "magnetoencephalography",
+        "meg",
+        "neuroimaging",
+        "neuroscience",
+        "python",
+        "statistics",
+        "visualization"
+      ],
+      "license": "BSD-3-Clause",
+      "has_license": true,
+      "brs": 72,
+      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (ECoG, EEG, MEG)",
+          "terms": 3
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (FIF/MNE)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "ECoG",
+          "EEG",
+          "MEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Decoding"
+        ],
+        "standards": [
+          "FIF/MNE"
+        ]
+      },
+      "days_since_push": 0,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-06-25T12:00:00+00:00",
+      "is_new": false,
+      "_score": 61.609,
+      "enriched": true,
+      "contributors": 496,
+      "releases_count": 67,
+      "total_downloads": 0,
+      "latest_release_tag": "v1.13.2",
+      "latest_release_at": "2026-09-11T16:34:07Z",
+      "commits_52w": 1171,
+      "activity_spark": [
+        30,
+        22,
+        28,
+        16,
+        29,
+        19,
+        32,
+        19,
+        45,
+        28,
+        52,
+        4
+      ],
+      "funding_platforms": [
+        "open_collective"
+      ],
+      "funding_url": "https://opencollective.com/mne-python",
+      "watchers": 84,
+      "size_kb": 176033,
+      "open_issues": 644,
+      "homepage": "https://mne.tools",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 100,
+        "citation": true,
+        "security_policy": true,
+        "ci": true,
+        "count": 7
+      },
+      "signals": {
+        "overall": 96,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 100,
+        "adoption": 80,
+        "team": 100,
+        "docs": 100
+      },
+      "owner": "mne-tools",
+      "repo": "mne-python",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (ecog, eeg).",
+      "matched_topics": [
+        "ecog",
+        "eeg",
+        "electroencephalography",
+        "machine-learning",
+        "meg",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "ecog",
+        "eeg",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": 10,
+      "stars_delta_30d": 31,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": [
+        "mne"
+      ]
+    },
+    {
       "full_name": "wzpan/wukong-robot",
       "html_url": "https://github.com/wzpan/wukong-robot",
       "description": "🤖 wukong-robot 是一个简单、灵活、优雅的中文语音对话机器人/智能音箱项目，支持ChatGPT多轮对话能力，还可能是首个支持脑机交互的开源智能音箱项目。",
-      "stars": 7142,
+      "stars": 7143,
       "forks": 1402,
       "language": "Python",
       "pushed_at": "2026-11-25T13:50:00Z",
-      "updated_at": "2026-12-19T06:40:52Z",
+      "updated_at": "2026-12-21T02:41:44Z",
       "topics": [
         "ai",
         "alexa",
@@ -4947,8 +4811,8 @@
         "unclear_license": false,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 3,
-      "stars_delta_30d": 10,
+      "stars_delta_7d": 4,
+      "stars_delta_30d": 11,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -5435,13 +5299,13 @@
           "LSL"
         ]
       },
-      "days_since_push": 3,
+      "days_since_push": 4,
       "active": true,
       "community_active": true,
       "category": "Signal Processing",
       "first_seen": "2026-12-12T12:00:00+00:00",
       "is_new": false,
-      "_score": 60.552,
+      "_score": 60.052,
       "enriched": true,
       "contributors": 13,
       "releases_count": 16,
@@ -5540,161 +5404,14 @@
       ]
     },
     {
-      "full_name": "CAMBI-tech/BciPy",
-      "html_url": "https://github.com/CAMBI-tech/BciPy",
-      "description": "Python Brain-Computer Interface Software",
-      "stars": 159,
-      "forks": 44,
-      "language": "Python",
-      "pushed_at": "2026-12-01T23:16:31Z",
-      "updated_at": "2026-12-11T17:53:39Z",
-      "topics": [
-        "bci",
-        "brain-computer-interface",
-        "data-acquisition",
-        "eeg",
-        "language-model",
-        "python",
-        "python3",
-        "signal-processing"
-      ],
-      "license": "BSD-3-Clause",
-      "has_license": true,
-      "brs": 78,
-      "relevance_tier": "L4_EXPLICIT_BCI",
-      "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (bci, brain-computer)",
-          "terms": 3
-        },
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Acquisition",
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 18,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 58.336,
-      "enriched": true,
-      "contributors": 24,
-      "releases_count": 13,
-      "total_downloads": 85,
-      "latest_release_tag": "v2.0.1",
-      "latest_release_at": "2026-11-24T21:30:24Z",
-      "commits_52w": 0,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 12,
-      "size_kb": 418837,
-      "open_issues": 3,
-      "homepage": "https://bcipy.github.io",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": true,
-        "health_pct": 62,
-        "citation": false,
-        "security_policy": false,
-        "ci": true,
-        "count": 4
-      },
-      "signals": {
-        "overall": 69,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 85,
-        "momentum": 0,
-        "adoption": 74,
-        "team": 85,
-        "docs": 100
-      },
-      "owner": "CAMBI-tech",
-      "repo": "BciPy",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface).",
-      "matched_topics": [
-        "bci",
-        "brain-computer-interface",
-        "eeg",
-        "signal-processing"
-      ],
-      "matched_keywords": [
-        "bci",
-        "brain-computer",
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.34,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
       "full_name": "cbrnr/kymo",
       "html_url": "https://github.com/cbrnr/kymo",
       "description": "A fast viewer for large EEG and MEG recordings.",
-      "stars": 12,
+      "stars": 13,
       "forks": 2,
       "language": "Rust",
       "pushed_at": "2026-12-18T09:53:52Z",
-      "updated_at": "2026-12-08T23:31:40Z",
+      "updated_at": "2026-12-20T23:00:06Z",
       "topics": [
         "biosignals",
         "ecg",
@@ -5749,11 +5466,11 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-11-24T00:00:00+00:00",
       "is_new": false,
-      "_score": 58.219,
+      "_score": 58.55,
       "enriched": true,
       "contributors": 2,
       "releases_count": 7,
-      "total_downloads": 134,
+      "total_downloads": 135,
       "latest_release_tag": "v0.6.0",
       "latest_release_at": "2026-12-18T10:05:27Z",
       "commits_52w": 362,
@@ -5801,7 +5518,7 @@
         "license": 100,
         "maintenance": 100,
         "momentum": 100,
-        "adoption": 47,
+        "adoption": 48,
         "team": 40,
         "docs": 70
       },
@@ -5828,7 +5545,7 @@
         "unclear_license": false,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 0,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 0,
       "rising": false,
       "falling": false,
@@ -5844,6 +5561,140 @@
         "edf",
         "mne"
       ]
+    },
+    {
+      "full_name": "pyRiemann/pyRiemann-qiskit",
+      "html_url": "https://github.com/pyRiemann/pyRiemann-qiskit",
+      "description": "A library for machine learning and quantum programming based on pyRiemann and Qiskit projects",
+      "stars": 30,
+      "forks": 16,
+      "language": "Python",
+      "pushed_at": "2026-12-19T21:02:03Z",
+      "updated_at": "2026-12-19T19:16:19Z",
+      "topics": [
+        "brain-computer-interface",
+        "covariance-matrix",
+        "machine-learning",
+        "python",
+        "qiskit",
+        "quantum-computing",
+        "riemannian-geometry"
+      ],
+      "license": "BSD-3-Clause",
+      "has_license": true,
+      "brs": 61,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
+          "terms": 2
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [
+          "Feature extraction",
+          "Decoding"
+        ],
+        "standards": []
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Decoding & ML",
+      "first_seen": "2026-12-19T18:00:00+00:00",
+      "is_new": true,
+      "_score": 58.112,
+      "enriched": true,
+      "contributors": 12,
+      "releases_count": 12,
+      "total_downloads": 0,
+      "latest_release_tag": "v0.6.0",
+      "latest_release_at": "2026-07-04T06:54:32Z",
+      "commits_52w": 75,
+      "activity_spark": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        5,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 3,
+      "size_kb": 4821,
+      "open_issues": 10,
+      "homepage": "https://pyriemann-qiskit.readthedocs.io/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 37,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 83,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 75,
+        "adoption": 50,
+        "team": 85,
+        "docs": 100
+      },
+      "owner": "pyRiemann",
+      "repo": "pyRiemann-qiskit",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "matched_topics": [
+        "brain-computer-interface",
+        "machine-learning"
+      ],
+      "matched_keywords": [
+        "brain-computer"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.34
+      },
+      "interop": []
     },
     {
       "full_name": "NeuroTechX/moabb",
@@ -5984,6 +5835,153 @@
       "falling": false,
       "axon_relevance": {
         "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
+      "full_name": "CAMBI-tech/BciPy",
+      "html_url": "https://github.com/CAMBI-tech/BciPy",
+      "description": "Python Brain-Computer Interface Software",
+      "stars": 159,
+      "forks": 44,
+      "language": "Python",
+      "pushed_at": "2026-12-01T23:16:31Z",
+      "updated_at": "2026-12-11T17:53:39Z",
+      "topics": [
+        "bci",
+        "brain-computer-interface",
+        "data-acquisition",
+        "eeg",
+        "language-model",
+        "python",
+        "python3",
+        "signal-processing"
+      ],
+      "license": "BSD-3-Clause",
+      "has_license": true,
+      "brs": 78,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (bci, brain-computer)",
+          "terms": 3
+        },
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Acquisition",
+          "Decoding"
+        ],
+        "standards": []
+      },
+      "days_since_push": 19,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 57.836,
+      "enriched": true,
+      "contributors": 24,
+      "releases_count": 13,
+      "total_downloads": 85,
+      "latest_release_tag": "v2.0.1",
+      "latest_release_at": "2026-11-24T21:30:24Z",
+      "commits_52w": 0,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 12,
+      "size_kb": 418837,
+      "open_issues": 3,
+      "homepage": "https://bcipy.github.io",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": true,
+        "health_pct": 62,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 69,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 85,
+        "momentum": 0,
+        "adoption": 74,
+        "team": 85,
+        "docs": 100
+      },
+      "owner": "CAMBI-tech",
+      "repo": "BciPy",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface).",
+      "matched_topics": [
+        "bci",
+        "brain-computer-interface",
+        "eeg",
+        "signal-processing"
+      ],
+      "matched_keywords": [
+        "bci",
+        "brain-computer",
+        "eeg"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.34,
         "signal_pipeline": 0.0,
         "protocol": 0.0,
         "privacy": 0.0,
@@ -7012,7 +7010,7 @@
         "no_recent_activity": false
       },
       "stars_delta_7d": 16,
-      "stars_delta_30d": 69,
+      "stars_delta_30d": 64,
       "rising": true,
       "falling": false,
       "axon_relevance": {
@@ -7074,17 +7072,17 @@
         "signal_chain": [],
         "standards": []
       },
-      "days_since_push": 43,
+      "days_since_push": 44,
       "active": false,
       "community_active": true,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-10-19T00:00:00+00:00",
       "is_new": false,
-      "_score": 55.433,
+      "_score": 54.934,
       "enriched": true,
       "contributors": 5,
       "releases_count": 1,
-      "total_downloads": 6708,
+      "total_downloads": 6713,
       "latest_release_tag": "v1.0",
       "latest_release_at": "2014-01-19T00:53:10Z",
       "commits_52w": 4,
@@ -7242,13 +7240,13 @@
           "LSL"
         ]
       },
-      "days_since_push": 19,
+      "days_since_push": 20,
       "active": true,
       "community_active": true,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-09-11T18:00:00+00:00",
       "is_new": false,
-      "_score": 55.308,
+      "_score": 54.808,
       "enriched": true,
       "contributors": 4,
       "releases_count": 46,
@@ -7831,11 +7829,11 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 53.552,
+      "_score": 53.555,
       "enriched": true,
       "contributors": 2,
       "releases_count": 16,
-      "total_downloads": 455,
+      "total_downloads": 456,
       "latest_release_tag": "1.17.6",
       "latest_release_at": "2026-06-27T05:09:21Z",
       "commits_52w": 61,
@@ -7985,13 +7983,13 @@
           "FIF/MNE"
         ]
       },
-      "days_since_push": 5,
+      "days_since_push": 6,
       "active": true,
       "community_active": true,
       "category": "Signal Processing",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 52.973,
+      "_score": 52.473,
       "enriched": true,
       "contributors": 3,
       "releases_count": 2,
@@ -8512,6 +8510,139 @@
       "interop": [
         "ble"
       ]
+    },
+    {
+      "full_name": "SilverLabUCL/pyNeuroMatic",
+      "html_url": "https://github.com/SilverLabUCL/pyNeuroMatic",
+      "description": "Python tools for acquiring, analysing and simulating electrophysiological data",
+      "stars": 15,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-19T21:55:47Z",
+      "updated_at": "2026-12-10T19:52:32Z",
+      "topics": [
+        "data-analysis",
+        "electrophysiology",
+        "neuroscience"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 41,
+      "relevance_tier": "L2_NEURO_TERM",
+      "relevance_ledger": [
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (electrophysiological, electrophysiology)",
+          "terms": 2
+        },
+        {
+          "points": 15,
+          "kind": "neuro",
+          "reason": "Neural context (neuroscience)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Other",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 51.743,
+      "enriched": true,
+      "contributors": 3,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 395,
+      "activity_spark": [
+        4,
+        8,
+        22,
+        16,
+        17,
+        27,
+        20,
+        10,
+        5,
+        18,
+        33,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 6,
+      "size_kb": 9993,
+      "open_issues": 20,
+      "homepage": "http://www.neuromatic.thinkrandom.com/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 75,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 5
+      },
+      "signals": {
+        "overall": 78,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 100,
+        "adoption": 24,
+        "team": 55,
+        "docs": 100
+      },
+      "owner": "SilverLabUCL",
+      "repo": "pyNeuroMatic",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (neuro).",
+      "matched_topics": [
+        "electrophysiology",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "electrophysiolog",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
     },
     {
       "full_name": "wonambi-python/wonambi",
@@ -9178,13 +9309,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 8,
+      "days_since_push": 9,
       "active": true,
       "community_active": true,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 50.56,
+      "_score": 50.06,
       "enriched": true,
       "contributors": 5,
       "releases_count": 15,
@@ -9321,13 +9452,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 11,
+      "days_since_push": 12,
       "active": true,
       "community_active": true,
       "category": "Signal Processing",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 49.418,
+      "_score": 48.918,
       "enriched": true,
       "contributors": 7,
       "releases_count": 0,
@@ -9550,168 +9681,6 @@
       "falling": false,
       "axon_relevance": {
         "acquisition": 0.34,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "OpenUploading/Synaptext",
-      "html_url": "https://github.com/OpenUploading/Synaptext",
-      "description": "Brain-to-text decoding (EEG, MEG, fMRI): published methods re-run with their authors' code, each result with the controls run for it: leakage, noise, shuffle. A CLI to measure them, audit your own decoder and build on the baselines.",
-      "stars": 3,
-      "forks": 2,
-      "language": "Python",
-      "pushed_at": "2026-12-18T21:26:59Z",
-      "updated_at": "2026-12-18T03:57:16Z",
-      "topics": [
-        "benchmark",
-        "brain-computer-interface",
-        "brain-to-text",
-        "eeg",
-        "evaluation",
-        "fmri",
-        "meg",
-        "neural-decoding",
-        "neuroscience"
-      ],
-      "license": "Apache-2.0",
-      "has_license": true,
-      "brs": 88,
-      "relevance_tier": "L4_EXPLICIT_BCI",
-      "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
-          "terms": 2
-        },
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG, MEG)",
-          "terms": 2
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (neural-decoding)",
-          "terms": 1
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro-anchored 'neural' phrase (e.g. neural interface/signal/decoding)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG",
-          "MEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-12-16T00:00:00+00:00",
-      "is_new": true,
-      "_score": 48.087,
-      "enriched": true,
-      "contributors": 4,
-      "releases_count": 2,
-      "total_downloads": 29,
-      "latest_release_tag": "v0.1.0",
-      "latest_release_at": "2026-12-15T22:42:29Z",
-      "commits_52w": 37,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        37,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 9636,
-      "open_issues": 8,
-      "homepage": "https://openuploading.github.io/Synaptext/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": true,
-        "health_pct": 100,
-        "citation": true,
-        "security_policy": false,
-        "ci": true,
-        "count": 6
-      },
-      "signals": {
-        "overall": 70,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 63,
-        "adoption": 23,
-        "team": 55,
-        "docs": 100
-      },
-      "owner": "OpenUploading",
-      "repo": "Synaptext",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
-      "matched_topics": [
-        "brain-computer-interface",
-        "eeg",
-        "meg",
-        "neural-decoding",
-        "neuroscience"
-      ],
-      "matched_keywords": [
-        "brain-computer",
-        "eeg",
-        "neural",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
         "signal_pipeline": 0.0,
         "protocol": 0.0,
         "privacy": 0.0,
@@ -10172,6 +10141,168 @@
       ]
     },
     {
+      "full_name": "OpenUploading/Synaptext",
+      "html_url": "https://github.com/OpenUploading/Synaptext",
+      "description": "Brain-to-text decoding (EEG, MEG, fMRI): published methods re-run with their authors' code, each result with the controls run for it: leakage, noise, shuffle. A CLI to measure them, audit your own decoder and build on the baselines.",
+      "stars": 3,
+      "forks": 2,
+      "language": "Python",
+      "pushed_at": "2026-12-18T21:26:59Z",
+      "updated_at": "2026-12-18T03:57:16Z",
+      "topics": [
+        "benchmark",
+        "brain-computer-interface",
+        "brain-to-text",
+        "eeg",
+        "evaluation",
+        "fmri",
+        "meg",
+        "neural-decoding",
+        "neuroscience"
+      ],
+      "license": "Apache-2.0",
+      "has_license": true,
+      "brs": 88,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
+          "terms": 2
+        },
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG, MEG)",
+          "terms": 2
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (neural-decoding)",
+          "terms": 1
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro-anchored 'neural' phrase (e.g. neural interface/signal/decoding)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG",
+          "MEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Decoding"
+        ],
+        "standards": []
+      },
+      "days_since_push": 2,
+      "active": true,
+      "community_active": true,
+      "category": "Decoding & ML",
+      "first_seen": "2026-12-16T00:00:00+00:00",
+      "is_new": true,
+      "_score": 47.63,
+      "enriched": true,
+      "contributors": 4,
+      "releases_count": 2,
+      "total_downloads": 30,
+      "latest_release_tag": "v0.1.0",
+      "latest_release_at": "2026-12-15T22:42:29Z",
+      "commits_52w": 37,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 0,
+      "size_kb": 9636,
+      "open_issues": 9,
+      "homepage": "https://openuploading.github.io/Synaptext/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 100,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 6
+      },
+      "signals": {
+        "overall": 70,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 63,
+        "adoption": 23,
+        "team": 55,
+        "docs": 100
+      },
+      "owner": "OpenUploading",
+      "repo": "Synaptext",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "matched_topics": [
+        "brain-computer-interface",
+        "eeg",
+        "meg",
+        "neural-decoding",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "brain-computer",
+        "eeg",
+        "neural",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
       "full_name": "ForeverBlue816/PhysioWave",
       "html_url": "https://github.com/ForeverBlue816/PhysioWave",
       "description": "[NeurIPS 2025] PhysioWave & PhysioWave-T: token-efficient wavelet foundation models for EEG, ECG and sEMG, with reliability-aware multimodal fusion",
@@ -10454,186 +10585,6 @@
       "interop": []
     },
     {
-      "full_name": "enkhbold470/bci-mcp",
-      "html_url": "https://github.com/enkhbold470/bci-mcp",
-      "description": "Stream live EEG brain state (focus, calm, attention) from any EEG device into Claude and any MCP client — a real Model Context Protocol server + brain-computer interface toolkit.",
-      "stars": 26,
-      "forks": 2,
-      "language": "Python",
-      "pushed_at": "2026-12-08T09:03:35Z",
-      "updated_at": "2026-12-18T17:40:32Z",
-      "topics": [
-        "ai",
-        "bci",
-        "brain-computer-interface",
-        "brainflow",
-        "brainwave",
-        "claude",
-        "eeg",
-        "lsl",
-        "mcp",
-        "model-context-protocol",
-        "muse",
-        "neurofeedback"
-      ],
-      "license": "MIT",
-      "has_license": true,
-      "brs": 95,
-      "relevance_tier": "L4_EXPLICIT_BCI",
-      "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (bci, brain-computer)",
-          "terms": 3
-        },
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        },
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (BrainFlow, LSL)",
-          "terms": 2
-        },
-        {
-          "points": 40,
-          "kind": "paradigm",
-          "reason": "BCI paradigm (Neurofeedback)",
-          "terms": 1
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (brainwave)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [
-          "Neurofeedback"
-        ],
-        "signal_chain": [
-          "Acquisition",
-          "Decoding",
-          "Application"
-        ],
-        "standards": [
-          "BrainFlow",
-          "LSL"
-        ]
-      },
-      "days_since_push": 12,
-      "active": true,
-      "community_active": true,
-      "category": "Protocols & OS",
-      "first_seen": "2026-06-25T12:00:00+00:00",
-      "is_new": false,
-      "_score": 47.009,
-      "enriched": true,
-      "contributors": 3,
-      "releases_count": 1,
-      "total_downloads": 0,
-      "latest_release_tag": "v0.2.0",
-      "latest_release_at": "2026-10-21T08:24:11Z",
-      "commits_52w": 98,
-      "activity_spark": [
-        0,
-        0,
-        8,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 4,
-      "size_kb": 4121,
-      "open_issues": 4,
-      "homepage": "https://enkhbold470.github.io/bci-mcp/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": false,
-        "health_pct": 71,
-        "citation": true,
-        "security_policy": false,
-        "ci": true,
-        "count": 5
-      },
-      "signals": {
-        "overall": 72,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 85,
-        "momentum": 80,
-        "adoption": 31,
-        "team": 55,
-        "docs": 100
-      },
-      "owner": "enkhbold470",
-      "repo": "bci-mcp",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface).",
-      "matched_topics": [
-        "bci",
-        "brain-computer-interface",
-        "eeg",
-        "neurofeedback"
-      ],
-      "matched_keywords": [
-        "bci",
-        "brain-computer",
-        "eeg",
-        "neuro",
-        "neurofeedback"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 2,
-      "stars_delta_30d": 3,
-      "rising": true,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 1.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": [
-        "brainflow",
-        "lsl"
-      ]
-    },
-    {
       "full_name": "antonio-pedro-ribeiro/muse",
       "html_url": "https://github.com/antonio-pedro-ribeiro/muse",
       "description": "Record, watch and analyze EEG from a Muse S Athena headband on your own computer: direct Bluetooth, live web/terminal views, lossless recording, plain-language reports.",
@@ -10688,11 +10639,11 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-11-08T12:00:00+00:00",
       "is_new": false,
-      "_score": 46.853,
+      "_score": 47.195,
       "enriched": true,
       "contributors": 2,
       "releases_count": 1,
-      "total_downloads": 9,
+      "total_downloads": 12,
       "latest_release_tag": "v0.1.0",
       "latest_release_at": "2026-11-06T22:03:19Z",
       "commits_52w": 24,
@@ -10781,98 +10732,127 @@
       ]
     },
     {
-      "full_name": "neuromodulation/PyPARRM",
-      "html_url": "https://github.com/neuromodulation/PyPARRM",
-      "description": "Python port of the PARRM algorithm for removing periodic artefacts from signals.",
-      "stars": 10,
-      "forks": 6,
+      "full_name": "enkhbold470/bci-mcp",
+      "html_url": "https://github.com/enkhbold470/bci-mcp",
+      "description": "Stream live EEG brain state (focus, calm, attention) from any EEG device into Claude and any MCP client — a real Model Context Protocol server + brain-computer interface toolkit.",
+      "stars": 27,
+      "forks": 2,
       "language": "Python",
-      "pushed_at": "2026-12-14T20:45:06Z",
-      "updated_at": "2026-11-09T17:24:47Z",
+      "pushed_at": "2026-12-08T09:03:35Z",
+      "updated_at": "2026-12-21T00:04:58Z",
       "topics": [
-        "artefact-rejection",
-        "artefact-removal",
-        "artifact-rejection",
-        "artifact-removal",
-        "deep-brain-stimulation",
-        "electrophysiology",
-        "neuromodulation",
-        "neuroscience",
-        "python",
-        "signal-processing"
+        "ai",
+        "bci",
+        "brain-computer-interface",
+        "brainflow",
+        "brainwave",
+        "claude",
+        "eeg",
+        "lsl",
+        "mcp",
+        "model-context-protocol",
+        "muse",
+        "neurofeedback"
       ],
       "license": "MIT",
       "has_license": true,
-      "brs": 48,
-      "relevance_tier": "L2_NEURO_TERM",
+      "brs": 95,
+      "relevance_tier": "L4_EXPLICIT_BCI",
       "relevance_ledger": [
         {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (deep-brain-stimulation, electrophysiology)",
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (bci, brain-computer)",
           "terms": 3
         },
         {
-          "points": 15,
-          "kind": "neuro",
-          "reason": "Neural context (brain, neuroscience)",
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (BrainFlow, LSL)",
           "terms": 2
+        },
+        {
+          "points": 40,
+          "kind": "paradigm",
+          "reason": "BCI paradigm (Neurofeedback)",
+          "terms": 1
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (brainwave)",
+          "terms": 1
         }
       ],
       "facets": {
-        "modality": [],
-        "paradigm": [],
-        "signal_chain": [
-          "Preprocessing"
+        "modality": [
+          "EEG"
         ],
-        "standards": []
+        "paradigm": [
+          "Neurofeedback"
+        ],
+        "signal_chain": [
+          "Acquisition",
+          "Decoding",
+          "Application"
+        ],
+        "standards": [
+          "BrainFlow",
+          "LSL"
+        ]
       },
-      "days_since_push": 5,
+      "days_since_push": 12,
       "active": true,
       "community_active": true,
-      "category": "Signal Processing",
+      "category": "Protocols & OS",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 46.707,
+      "_score": 47.167,
       "enriched": true,
-      "contributors": 4,
-      "releases_count": 3,
+      "contributors": 3,
+      "releases_count": 1,
       "total_downloads": 0,
-      "latest_release_tag": "v1.1.1",
-      "latest_release_at": "2024-12-30T16:34:44Z",
-      "commits_52w": 49,
+      "latest_release_tag": "v0.2.0",
+      "latest_release_at": "2026-10-21T08:24:11Z",
+      "commits_52w": 98,
       "activity_spark": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
+        0,
+        0,
+        8,
+        0,
         1,
         0,
         0,
+        0,
+        0,
         1,
+        0,
         0
       ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 2,
-      "size_kb": 2062,
-      "open_issues": 1,
-      "homepage": "https://pyparrm.readthedocs.io/en/main/",
+      "watchers": 4,
+      "size_kb": 4121,
+      "open_issues": 4,
+      "homepage": "https://enkhbold470.github.io/bci-mcp/",
       "archived": false,
       "disabled": false,
       "foundation": {
         "license_file": true,
         "readme": true,
-        "contributing": false,
+        "contributing": true,
         "code_of_conduct": false,
-        "health_pct": 50,
+        "health_pct": 71,
         "citation": true,
         "security_policy": false,
         "ci": true,
-        "count": 4
+        "count": 5
       },
       "signals": {
         "overall": 72,
@@ -10884,24 +10864,28 @@
           "multi-contributor"
         ],
         "license": 100,
-        "maintenance": 100,
-        "momentum": 68,
-        "adoption": 27,
+        "maintenance": 85,
+        "momentum": 80,
+        "adoption": 31,
         "team": 55,
         "docs": 100
       },
-      "owner": "neuromodulation",
-      "repo": "PyPARRM",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (neuro).",
+      "owner": "enkhbold470",
+      "repo": "bci-mcp",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface).",
       "matched_topics": [
-        "electrophysiology",
-        "neuroscience",
-        "signal-processing"
+        "bci",
+        "brain-computer-interface",
+        "eeg",
+        "neurofeedback"
       ],
       "matched_keywords": [
-        "electrophysiolog",
-        "neuro"
+        "bci",
+        "brain-computer",
+        "eeg",
+        "neuro",
+        "neurofeedback"
       ],
       "quality_flags": {
         "possible_false_positive": false,
@@ -10910,29 +10894,32 @@
         "unclear_license": false,
         "no_recent_activity": false
       },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
+      "stars_delta_7d": 3,
+      "stars_delta_30d": 4,
+      "rising": true,
       "falling": false,
       "axon_relevance": {
         "acquisition": 0.0,
-        "signal_pipeline": 0.34,
-        "protocol": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 1.0,
         "privacy": 0.0,
         "runtime": 0.0,
         "sdk": 0.0
       },
-      "interop": []
+      "interop": [
+        "brainflow",
+        "lsl"
+      ]
     },
     {
       "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "html_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-      "stars": 931,
+      "stars": 1000,
       "forks": 171,
       "language": "Python",
-      "pushed_at": "2026-12-20T12:55:26Z",
-      "updated_at": "2026-12-20T21:24:45Z",
+      "pushed_at": "2026-12-21T03:08:31Z",
+      "updated_at": "2026-12-21T05:22:07Z",
       "topics": [
         "biorxiv",
         "biosignals",
@@ -10979,14 +10966,14 @@
       "category": "Protocols & OS",
       "first_seen": "2026-11-24T12:00:00+00:00",
       "is_new": false,
-      "_score": 46.416,
+      "_score": 46.85,
       "enriched": true,
       "contributors": 11,
       "releases_count": 1,
       "total_downloads": 541,
       "latest_release_tag": "research-artifacts-v1",
       "latest_release_at": "2026-11-24T05:37:42Z",
-      "commits_52w": 19,
+      "commits_52w": 21,
       "activity_spark": [
         0,
         0,
@@ -10999,13 +10986,13 @@
         0,
         1,
         0,
-        9
+        11
       ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 105,
-      "size_kb": 20083,
-      "open_issues": 26,
+      "watchers": 107,
+      "size_kb": 20135,
+      "open_issues": 23,
       "homepage": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
       "archived": false,
       "disabled": false,
@@ -11021,7 +11008,7 @@
         "count": 7
       },
       "signals": {
-        "overall": 83,
+        "overall": 84,
         "basis": "enriched",
         "badges": [
           "osi-licensed",
@@ -11031,8 +11018,8 @@
         ],
         "license": 100,
         "maintenance": 100,
-        "momentum": 52,
-        "adoption": 75,
+        "momentum": 54,
+        "adoption": 76,
         "team": 85,
         "docs": 100
       },
@@ -11055,7 +11042,7 @@
         "unclear_license": false,
         "no_recent_activity": true
       },
-      "stars_delta_7d": 53,
+      "stars_delta_7d": 122,
       "stars_delta_30d": 0,
       "rising": true,
       "falling": false,
@@ -11198,6 +11185,150 @@
       "axon_relevance": {
         "acquisition": 0.0,
         "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
+      "full_name": "neuromodulation/PyPARRM",
+      "html_url": "https://github.com/neuromodulation/PyPARRM",
+      "description": "Python port of the PARRM algorithm for removing periodic artefacts from signals.",
+      "stars": 10,
+      "forks": 6,
+      "language": "Python",
+      "pushed_at": "2026-12-14T20:45:06Z",
+      "updated_at": "2026-11-09T17:24:47Z",
+      "topics": [
+        "artefact-rejection",
+        "artefact-removal",
+        "artifact-rejection",
+        "artifact-removal",
+        "deep-brain-stimulation",
+        "electrophysiology",
+        "neuromodulation",
+        "neuroscience",
+        "python",
+        "signal-processing"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 48,
+      "relevance_tier": "L2_NEURO_TERM",
+      "relevance_ledger": [
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (deep-brain-stimulation, electrophysiology)",
+          "terms": 3
+        },
+        {
+          "points": 15,
+          "kind": "neuro",
+          "reason": "Neural context (brain, neuroscience)",
+          "terms": 2
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [
+          "Preprocessing"
+        ],
+        "standards": []
+      },
+      "days_since_push": 6,
+      "active": true,
+      "community_active": true,
+      "category": "Signal Processing",
+      "first_seen": "2026-06-25T12:00:00+00:00",
+      "is_new": false,
+      "_score": 46.207,
+      "enriched": true,
+      "contributors": 4,
+      "releases_count": 3,
+      "total_downloads": 0,
+      "latest_release_tag": "v1.1.1",
+      "latest_release_at": "2024-12-30T16:34:44Z",
+      "commits_52w": 49,
+      "activity_spark": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 2,
+      "size_kb": 2062,
+      "open_issues": 1,
+      "homepage": "https://pyparrm.readthedocs.io/en/main/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 50,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 72,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 68,
+        "adoption": 27,
+        "team": 55,
+        "docs": 100
+      },
+      "owner": "neuromodulation",
+      "repo": "PyPARRM",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (neuro).",
+      "matched_topics": [
+        "electrophysiology",
+        "neuroscience",
+        "signal-processing"
+      ],
+      "matched_keywords": [
+        "electrophysiolog",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.34,
         "protocol": 0.0,
         "privacy": 0.0,
         "runtime": 0.0,
@@ -11642,137 +11773,6 @@
       "interop": []
     },
     {
-      "full_name": "xiaobaben/BrainBench",
-      "html_url": "https://github.com/xiaobaben/BrainBench",
-      "description": "[ICLR2027] BrainBench: Benchmarking Large Language Models for Comprehensive EEG Understanding",
-      "stars": 7,
-      "forks": 1,
-      "language": "Python",
-      "pushed_at": "2026-12-19T07:09:40Z",
-      "updated_at": "2026-12-19T07:02:38Z",
-      "topics": [
-        "brain-signal-analysis",
-        "comprehensive-eeg-understanding",
-        "eeg"
-      ],
-      "license": null,
-      "has_license": false,
-      "brs": 55,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (brain-signal)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-08-10T00:00:00+00:00",
-      "is_new": false,
-      "_score": 45.428,
-      "enriched": true,
-      "contributors": 1,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 78,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 3996,
-      "open_issues": 0,
-      "homepage": "https://openreview.net/forum?id=xuuGeDYUIb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": false,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 28,
-        "citation": false,
-        "security_policy": false,
-        "ci": false,
-        "count": 1
-      },
-      "signals": {
-        "overall": 51,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 76,
-        "adoption": 18,
-        "team": 20,
-        "docs": 70
-      },
-      "owner": "xiaobaben",
-      "repo": "BrainBench",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
-      "matched_topics": [
-        "eeg"
-      ],
-      "matched_keywords": [
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": true,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
       "full_name": "kalomak/fNIRSAtlas",
       "html_url": "https://github.com/kalomak/fNIRSAtlas",
       "description": "A Large-scale fNIRS Machine Learning Benchmark",
@@ -12083,138 +12083,6 @@
       ]
     },
     {
-      "full_name": "zrr1999/eeg-networks-pytorch",
-      "html_url": "https://github.com/zrr1999/eeg-networks-pytorch",
-      "description": "Implementation of various simple networks based on PyTorch to classify EEG signals.",
-      "stars": 11,
-      "forks": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-19T05:59:50Z",
-      "updated_at": "2026-03-03T16:21:37Z",
-      "topics": [
-        "deep-learning",
-        "eeg",
-        "eeg-classification",
-        "eeg-net",
-        "eeg-signals",
-        "pytorch"
-      ],
-      "license": null,
-      "has_license": false,
-      "brs": 40,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-12-19T06:00:00+00:00",
-      "is_new": true,
-      "_score": 45.035,
-      "enriched": true,
-      "contributors": 3,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 5,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 53,
-      "open_issues": 1,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": false,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 28,
-        "citation": false,
-        "security_policy": false,
-        "ci": true,
-        "count": 2
-      },
-      "signals": {
-        "overall": 45,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained",
-          "multi-contributor"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 31,
-        "adoption": 22,
-        "team": 55,
-        "docs": 40
-      },
-      "owner": "zrr1999",
-      "repo": "eeg-networks-pytorch",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
-      "matched_topics": [
-        "deep-learning",
-        "eeg"
-      ],
-      "matched_keywords": [
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": true,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
       "full_name": "Shisi141414/MuseRecorder",
       "html_url": "https://github.com/Shisi141414/MuseRecorder",
       "description": "Muse S (Gen 2) 脑电记录器：实时脑电·质量·电量·CSV 记录 / BLE EEG recorder for Muse headbands",
@@ -12237,7 +12105,7 @@
       ],
       "license": "MIT",
       "has_license": true,
-      "brs": 87,
+      "brs": 77,
       "relevance_tier": "L4_EXPLICIT_BCI",
       "relevance_ledger": [
         {
@@ -12250,12 +12118,6 @@
           "points": 40,
           "kind": "modality",
           "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        },
-        {
-          "points": 45,
-          "kind": "hardware",
-          "reason": "Named BCI hardware (muse-eeg)",
           "terms": 1
         }
       ],
@@ -12366,6 +12228,130 @@
         "ble",
         "muse"
       ]
+    },
+    {
+      "full_name": "Jalte-Diye-Foundation/NuroLab",
+      "html_url": "https://github.com/Jalte-Diye-Foundation/NuroLab",
+      "description": "Smart devices for Improvement of Mental Health",
+      "stars": 7,
+      "forks": 5,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-19T20:19:47Z",
+      "updated_at": "2026-09-16T07:09:47Z",
+      "topics": [
+        "brain-computer-interface",
+        "brain-imaging",
+        "mental-health",
+        "mental-peace"
+      ],
+      "license": null,
+      "has_license": false,
+      "brs": 61,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
+          "terms": 2
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Other",
+      "first_seen": "2026-06-25T12:00:00+00:00",
+      "is_new": false,
+      "_score": 44.342,
+      "enriched": true,
+      "contributors": 2,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 19,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 2,
+      "size_kb": 723086,
+      "open_issues": 5,
+      "homepage": "https://reallyrealeducation.org/Nurolab.html",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": false,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 75,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 49,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 52,
+        "adoption": 18,
+        "team": 40,
+        "docs": 70
+      },
+      "owner": "Jalte-Diye-Foundation",
+      "repo": "NuroLab",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "matched_topics": [
+        "brain-computer-interface"
+      ],
+      "matched_keywords": [
+        "brain-computer"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": true,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
     },
     {
       "full_name": "KonstantinosBarmpas/NeuroRVQ",
@@ -12593,13 +12579,13 @@
           "FIF/MNE"
         ]
       },
-      "days_since_push": 10,
+      "days_since_push": 11,
       "active": true,
       "community_active": true,
       "category": "Decoding & ML",
       "first_seen": "2026-07-28T06:00:00+00:00",
       "is_new": false,
-      "_score": 44.167,
+      "_score": 43.667,
       "enriched": true,
       "contributors": 2,
       "releases_count": 0,
@@ -12747,13 +12733,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 7,
+      "days_since_push": 8,
       "active": true,
       "community_active": true,
       "category": "Decoding & ML",
       "first_seen": "2026-08-10T00:00:00+00:00",
       "is_new": false,
-      "_score": 44.056,
+      "_score": 43.556,
       "enriched": true,
       "contributors": 1,
       "releases_count": 0,
@@ -12795,14 +12781,14 @@
         "count": 4
       },
       "signals": {
-        "overall": 61,
+        "overall": 58,
         "basis": "enriched",
         "badges": [
           "osi-licensed",
           "actively-maintained"
         ],
         "license": 100,
-        "maintenance": 100,
+        "maintenance": 85,
         "momentum": 45,
         "adoption": 26,
         "team": 20,
@@ -12837,150 +12823,6 @@
         "protocol": 0.0,
         "privacy": 0.0,
         "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "Larryzpl123/RDIMC",
-      "html_url": "https://github.com/Larryzpl123/RDIMC",
-      "description": "Interactive 3D demo of jPCA: rotational dynamics in motor cortex population activity, comparing a synthetic linear model with real monkey reaching data. Linear Algebra class project.",
-      "stars": 5,
-      "forks": 2,
-      "language": "HTML",
-      "pushed_at": "2026-12-18T18:11:41Z",
-      "updated_at": "2026-12-02T16:55:40Z",
-      "topics": [
-        "brain-computer-interface",
-        "computational-neuroscience",
-        "data-visualization",
-        "dynamical-systems",
-        "eigenvalues",
-        "jpca",
-        "least-squares",
-        "linear-algebra",
-        "motor-cortex",
-        "neural-dynamics",
-        "neuroscience",
-        "pca"
-      ],
-      "license": null,
-      "has_license": false,
-      "brs": 71,
-      "relevance_tier": "L4_EXPLICIT_BCI",
-      "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
-          "terms": 2
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (motor-cortex)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Other",
-      "first_seen": "2026-12-03T12:00:00+00:00",
-      "is_new": false,
-      "_score": 43.884,
-      "enriched": true,
-      "contributors": 3,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 24,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        0,
-        15,
-        5,
-        1,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 31015,
-      "open_issues": 0,
-      "homepage": "https://larryzpl123.github.io/RDIMC/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": false,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 28,
-        "citation": true,
-        "security_policy": false,
-        "ci": true,
-        "count": 3
-      },
-      "signals": {
-        "overall": 52,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained",
-          "multi-contributor"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 56,
-        "adoption": 16,
-        "team": 55,
-        "docs": 70
-      },
-      "owner": "Larryzpl123",
-      "repo": "RDIMC",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
-      "matched_topics": [
-        "brain-computer-interface",
-        "neuroscience"
-      ],
-      "matched_keywords": [
-        "brain-computer",
-        "neural",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": true,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.34,
         "sdk": 0.0
       },
       "interop": []
@@ -13150,11 +12992,155 @@
       "interop": []
     },
     {
+      "full_name": "Larryzpl123/RDIMC",
+      "html_url": "https://github.com/Larryzpl123/RDIMC",
+      "description": "Interactive 3D demo of jPCA: rotational dynamics in motor cortex population activity, comparing a synthetic linear model with real monkey reaching data. Linear Algebra class project.",
+      "stars": 5,
+      "forks": 2,
+      "language": "HTML",
+      "pushed_at": "2026-12-18T18:11:41Z",
+      "updated_at": "2026-12-02T16:55:40Z",
+      "topics": [
+        "brain-computer-interface",
+        "computational-neuroscience",
+        "data-visualization",
+        "dynamical-systems",
+        "eigenvalues",
+        "jpca",
+        "least-squares",
+        "linear-algebra",
+        "motor-cortex",
+        "neural-dynamics",
+        "neuroscience",
+        "pca"
+      ],
+      "license": null,
+      "has_license": false,
+      "brs": 71,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
+          "terms": 2
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (motor-cortex)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [
+          "Decoding"
+        ],
+        "standards": []
+      },
+      "days_since_push": 2,
+      "active": true,
+      "community_active": true,
+      "category": "Other",
+      "first_seen": "2026-12-03T12:00:00+00:00",
+      "is_new": false,
+      "_score": 43.384,
+      "enriched": true,
+      "contributors": 3,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 24,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        15,
+        5,
+        1,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 0,
+      "size_kb": 31015,
+      "open_issues": 0,
+      "homepage": "https://larryzpl123.github.io/RDIMC/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": false,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 28,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 3
+      },
+      "signals": {
+        "overall": 52,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained",
+          "multi-contributor"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 56,
+        "adoption": 16,
+        "team": 55,
+        "docs": 70
+      },
+      "owner": "Larryzpl123",
+      "repo": "RDIMC",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "matched_topics": [
+        "brain-computer-interface",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "brain-computer",
+        "neural",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": true,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.34,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
       "full_name": "cortex-lab/phy",
       "html_url": "https://github.com/cortex-lab/phy",
       "description": "phy: interactive visualization and manual spike sorting of large-scale ephys data",
       "stars": 438,
-      "forks": 193,
+      "forks": 192,
       "language": "Python",
       "pushed_at": "2026-12-20T11:09:36Z",
       "updated_at": "2026-12-14T03:05:00Z",
@@ -13195,11 +13181,11 @@
       "category": "Other",
       "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 43.237,
+      "_score": 43.316,
       "enriched": true,
       "contributors": 29,
       "releases_count": 1,
-      "total_downloads": 15,
+      "total_downloads": 16,
       "latest_release_tag": "v2.1.0",
       "latest_release_at": "2026-07-17T10:45:00Z",
       "commits_52w": 213,
@@ -13285,149 +13271,13 @@
       "interop": []
     },
     {
-      "full_name": "fangq/redbirdpy",
-      "html_url": "https://github.com/fangq/redbirdpy",
-      "description": "Python port of Redbird - a comprehensive DOT image reconstruction toolbox",
-      "stars": 5,
-      "forks": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-15T22:45:44Z",
-      "updated_at": "2026-11-01T16:16:25Z",
-      "topics": [
-        "continuous-wave",
-        "diffuse-optical-tomography",
-        "finite-element-methods",
-        "fnirs",
-        "frequency-domain",
-        "inverse-problem",
-        "inverse-scattering",
-        "medical-imaging",
-        "model-based-reconstruction",
-        "nirs",
-        "photon-transport",
-        "physics-simulation"
-      ],
-      "license": "GPL-3.0",
-      "has_license": true,
-      "brs": 40,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (fNIRS)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "fNIRS"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 4,
-      "active": true,
-      "community_active": true,
-      "category": "Other",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 43.228,
-      "enriched": true,
-      "contributors": 1,
-      "releases_count": 2,
-      "total_downloads": 0,
-      "latest_release_tag": "v0.6.0",
-      "latest_release_at": "2026-11-01T16:09:34Z",
-      "commits_52w": 75,
-      "activity_spark": [
-        0,
-        0,
-        15,
-        6,
-        1,
-        0,
-        0,
-        0,
-        0,
-        6,
-        1,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 348,
-      "open_issues": 0,
-      "homepage": "https://neurojson.org/Page/Redbird",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 42,
-        "citation": false,
-        "security_policy": false,
-        "ci": true,
-        "count": 3
-      },
-      "signals": {
-        "overall": 66,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 75,
-        "adoption": 20,
-        "team": 20,
-        "docs": 100
-      },
-      "owner": "fangq",
-      "repo": "redbirdpy",
-      "evidence_tier": "L0_WEAK_ADJACENT",
-      "inclusion_reason": "Weak adjacent signal; flagged for review.",
-      "matched_topics": [
-        "fnirs"
-      ],
-      "matched_keywords": [],
-      "quality_flags": {
-        "possible_false_positive": true,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
       "full_name": "sccn/eeglab",
       "html_url": "https://github.com/sccn/eeglab",
       "description": "EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and developed at the SCCN/UCSD",
       "stars": 821,
       "forks": 281,
       "language": "MATLAB",
-      "pushed_at": "2026-12-20T18:36:31Z",
+      "pushed_at": "2026-12-21T04:38:56Z",
       "updated_at": "2026-12-20T00:37:45Z",
       "topics": [
         "biosignal",
@@ -13486,14 +13336,14 @@
       "category": "Hardware & Acquisition",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 43.061,
+      "_score": 43.092,
       "enriched": true,
       "contributors": 64,
       "releases_count": 0,
       "total_downloads": 0,
       "latest_release_tag": "",
       "latest_release_at": "",
-      "commits_52w": 165,
+      "commits_52w": 169,
       "activity_spark": [
         0,
         13,
@@ -13506,13 +13356,13 @@
         22,
         4,
         28,
-        2
+        6
       ],
       "funding_platforms": [],
       "funding_url": "",
       "watchers": 26,
-      "size_kb": 94257,
-      "open_issues": 86,
+      "size_kb": 94195,
+      "open_issues": 85,
       "homepage": "https://eeglab.ucsd.edu/",
       "archived": false,
       "disabled": false,
@@ -13769,7 +13619,7 @@
       },
       "days_since_push": 34,
       "active": false,
-      "community_active": true,
+      "community_active": false,
       "category": "Hardware & Acquisition",
       "first_seen": "2026-07-03T06:00:00+00:00",
       "is_new": false,
@@ -14184,87 +14034,84 @@
       "interop": []
     },
     {
-      "full_name": "Yiming-S/DA4BCI",
-      "html_url": "https://github.com/Yiming-S/DA4BCI",
-      "description": "Compare 10 domain adaptation methods in R to align EEG features across sessions or participants. Measure distribution shift before and after alignment.",
-      "stars": 4,
-      "forks": 1,
-      "language": "R",
-      "pushed_at": "2026-12-17T23:07:17Z",
-      "updated_at": "2026-12-17T19:08:48Z",
+      "full_name": "fangq/redbirdpy",
+      "html_url": "https://github.com/fangq/redbirdpy",
+      "description": "Python port of Redbird - a comprehensive DOT image reconstruction toolbox",
+      "stars": 5,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-15T22:45:44Z",
+      "updated_at": "2026-11-01T16:16:25Z",
       "topics": [
-        "brain-computer-interface",
-        "domain-adaptation",
-        "eeg",
-        "eeg-analysis",
-        "machine-learning",
-        "r",
-        "r-package",
-        "r-stats"
+        "continuous-wave",
+        "diffuse-optical-tomography",
+        "finite-element-methods",
+        "fnirs",
+        "frequency-domain",
+        "inverse-problem",
+        "inverse-scattering",
+        "medical-imaging",
+        "model-based-reconstruction",
+        "nirs",
+        "photon-transport",
+        "physics-simulation"
       ],
-      "license": "NOASSERTION",
-      "has_license": false,
-      "brs": 77,
-      "relevance_tier": "L4_EXPLICIT_BCI",
+      "license": "GPL-3.0",
+      "has_license": true,
+      "brs": 40,
+      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
       "relevance_ledger": [
-        {
-          "points": 55,
-          "kind": "core",
-          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
-          "terms": 2
-        },
         {
           "points": 40,
           "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
+          "reason": "Acquisition modality (fNIRS)",
           "terms": 1
         }
       ],
       "facets": {
         "modality": [
-          "EEG"
+          "fNIRS"
         ],
         "paradigm": [],
         "signal_chain": [
-          "Feature extraction",
           "Decoding"
         ],
         "standards": []
       },
-      "days_since_push": 2,
+      "days_since_push": 5,
       "active": true,
       "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-07-02T06:00:00+00:00",
+      "category": "Other",
+      "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 42.165,
+      "_score": 42.728,
       "enriched": true,
-      "contributors": 2,
-      "releases_count": 1,
+      "contributors": 1,
+      "releases_count": 2,
       "total_downloads": 0,
-      "latest_release_tag": "v0.2.0",
-      "latest_release_at": "2026-12-17T20:09:55Z",
-      "commits_52w": 20,
+      "latest_release_tag": "v0.6.0",
+      "latest_release_at": "2026-11-01T16:09:34Z",
+      "commits_52w": 75,
       "activity_spark": [
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
+        15,
         6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
         0
       ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 3,
-      "size_kb": 46284,
+      "watchers": 0,
+      "size_kb": 348,
       "open_issues": 0,
-      "homepage": "https://yimings.com.cn/portfolio/2024-r-package-da4bci/",
+      "homepage": "https://neurojson.org/Page/Redbird",
       "archived": false,
       "disabled": false,
       "foundation": {
@@ -14273,43 +14120,39 @@
         "contributing": false,
         "code_of_conduct": false,
         "health_pct": 42,
-        "citation": true,
+        "citation": false,
         "security_policy": false,
         "ci": true,
-        "count": 4
+        "count": 3
       },
       "signals": {
-        "overall": 49,
+        "overall": 66,
         "basis": "enriched",
         "badges": [
+          "osi-licensed",
           "actively-maintained",
           "has-releases"
         ],
-        "license": 0,
+        "license": 100,
         "maintenance": 100,
-        "momentum": 53,
-        "adoption": 16,
-        "team": 40,
-        "docs": 70
+        "momentum": 75,
+        "adoption": 20,
+        "team": 20,
+        "docs": 100
       },
-      "owner": "Yiming-S",
-      "repo": "DA4BCI",
-      "evidence_tier": "L3_EXPLICIT_BCI",
-      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "owner": "fangq",
+      "repo": "redbirdpy",
+      "evidence_tier": "L0_WEAK_ADJACENT",
+      "inclusion_reason": "Weak adjacent signal; flagged for review.",
       "matched_topics": [
-        "brain-computer-interface",
-        "eeg",
-        "machine-learning"
+        "fnirs"
       ],
-      "matched_keywords": [
-        "brain-computer",
-        "eeg"
-      ],
+      "matched_keywords": [],
       "quality_flags": {
-        "possible_false_positive": false,
+        "possible_false_positive": true,
         "low_metadata": false,
         "missing_license": false,
-        "unclear_license": true,
+        "unclear_license": false,
         "no_recent_activity": false
       },
       "stars_delta_7d": 0,
@@ -14449,8 +14292,8 @@
         "unclear_license": false,
         "no_recent_activity": true
       },
-      "stars_delta_7d": 2,
-      "stars_delta_30d": 2,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
       "rising": false,
       "falling": false,
       "axon_relevance": {
@@ -14607,75 +14450,77 @@
       "interop": []
     },
     {
-      "full_name": "eegdash/eegdash-corpus",
-      "html_url": "https://github.com/eegdash/eegdash-corpus",
-      "description": "Code and records for EEGDash Corpus v0: 78 public EEG datasets (13,000+ hours) converted into a training-ready Zarr store for EEG foundation models. MLESP 2026.",
-      "stars": 3,
-      "forks": 0,
+      "full_name": "ppsp-team/HyPyP",
+      "html_url": "https://github.com/ppsp-team/HyPyP",
+      "description": "The Hyperscanning Python Pipeline",
+      "stars": 103,
+      "forks": 48,
       "language": "Python",
-      "pushed_at": "2026-12-19T03:41:29Z",
-      "updated_at": "2026-12-18T11:34:54Z",
+      "pushed_at": "2026-12-20T23:38:37Z",
+      "updated_at": "2026-12-18T21:59:46Z",
       "topics": [
-        "brain-decoding",
-        "corpus",
-        "eeg"
+        "eeg",
+        "fnirs",
+        "hyperscanning",
+        "meg",
+        "neuroscience"
       ],
       "license": "BSD-3-Clause",
       "has_license": true,
-      "brs": 40,
+      "brs": 49,
       "relevance_tier": "L3_MODALITY_OR_PARADIGM",
       "relevance_ledger": [
         {
           "points": 40,
           "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
+          "reason": "Acquisition modality (EEG, MEG, fNIRS)",
+          "terms": 3
         }
       ],
       "facets": {
         "modality": [
-          "EEG"
+          "EEG",
+          "MEG",
+          "fNIRS"
         ],
         "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
+        "signal_chain": [],
         "standards": []
       },
-      "days_since_push": 1,
+      "days_since_push": 0,
       "active": true,
       "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-11-17T12:00:00+00:00",
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-07-02T00:00:00+00:00",
       "is_new": false,
-      "_score": 41.895,
+      "_score": 41.78,
       "enriched": true,
-      "contributors": 3,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 20,
+      "contributors": 24,
+      "releases_count": 22,
+      "total_downloads": 20,
+      "latest_release_tag": "v0.6.2",
+      "latest_release_at": "2026-10-04T17:40:49Z",
+      "commits_52w": 103,
       "activity_spark": [
+        17,
         0,
         0,
         0,
         0,
-        4,
-        5,
-        2,
         0,
-        3,
-        2,
-        4,
-        0
+        0,
+        0,
+        0,
+        0,
+        33,
+        4
       ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 0,
-      "size_kb": 2953,
-      "open_issues": 3,
-      "homepage": "https://eegdash.org/corpus/",
+      "watchers": 6,
+      "size_kb": 136880,
+      "open_issues": 31,
+      "homepage": "",
       "archived": false,
       "disabled": false,
       "foundation": {
@@ -14690,35 +14535,183 @@
         "count": 3
       },
       "signals": {
-        "overall": 66,
+        "overall": 84,
         "basis": "enriched",
         "badges": [
           "osi-licensed",
           "actively-maintained",
+          "has-releases",
           "multi-contributor"
         ],
         "license": 100,
         "maintenance": 100,
-        "momentum": 53,
-        "adoption": 12,
-        "team": 55,
-        "docs": 100
+        "momentum": 81,
+        "adoption": 67,
+        "team": 85,
+        "docs": 70
       },
-      "owner": "eegdash",
-      "repo": "eegdash-corpus",
+      "owner": "ppsp-team",
+      "repo": "HyPyP",
       "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg, meg).",
       "matched_topics": [
-        "eeg"
+        "eeg",
+        "fnirs",
+        "meg",
+        "neuroscience"
       ],
       "matched_keywords": [
-        "eeg"
+        "eeg",
+        "neuro"
       ],
       "quality_flags": {
         "possible_false_positive": false,
         "low_metadata": false,
         "missing_license": false,
         "unclear_license": false,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": -1,
+      "stars_delta_30d": -1,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
+      "full_name": "Yiming-S/DA4BCI",
+      "html_url": "https://github.com/Yiming-S/DA4BCI",
+      "description": "Compare 10 domain adaptation methods in R to align EEG features across sessions or participants. Measure distribution shift before and after alignment.",
+      "stars": 4,
+      "forks": 1,
+      "language": "R",
+      "pushed_at": "2026-12-17T23:07:17Z",
+      "updated_at": "2026-12-17T19:08:48Z",
+      "topics": [
+        "brain-computer-interface",
+        "domain-adaptation",
+        "eeg",
+        "eeg-analysis",
+        "machine-learning",
+        "r",
+        "r-package",
+        "r-stats"
+      ],
+      "license": "NOASSERTION",
+      "has_license": false,
+      "brs": 77,
+      "relevance_tier": "L4_EXPLICIT_BCI",
+      "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (brain-computer, brain-computer-interface)",
+          "terms": 2
+        },
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Feature extraction",
+          "Decoding"
+        ],
+        "standards": []
+      },
+      "days_since_push": 3,
+      "active": true,
+      "community_active": true,
+      "category": "Decoding & ML",
+      "first_seen": "2026-07-02T06:00:00+00:00",
+      "is_new": false,
+      "_score": 41.665,
+      "enriched": true,
+      "contributors": 2,
+      "releases_count": 1,
+      "total_downloads": 0,
+      "latest_release_tag": "v0.2.0",
+      "latest_release_at": "2026-12-17T20:09:55Z",
+      "commits_52w": 20,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        6,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 3,
+      "size_kb": 46284,
+      "open_issues": 0,
+      "homepage": "https://yimings.com.cn/portfolio/2024-r-package-da4bci/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 42,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 49,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained",
+          "has-releases"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 53,
+        "adoption": 16,
+        "team": 40,
+        "docs": 70
+      },
+      "owner": "Yiming-S",
+      "repo": "DA4BCI",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (brain-computer-interface).",
+      "matched_topics": [
+        "brain-computer-interface",
+        "eeg",
+        "machine-learning"
+      ],
+      "matched_keywords": [
+        "brain-computer",
+        "eeg"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": true,
         "no_recent_activity": false
       },
       "stars_delta_7d": 0,
@@ -14734,6 +14727,147 @@
         "sdk": 0.0
       },
       "interop": []
+    },
+    {
+      "full_name": "emanueldellipaoli01-a11y/eeg-preprocessing-forensics",
+      "html_url": "https://github.com/emanueldellipaoli01-a11y/eeg-preprocessing-forensics",
+      "description": "",
+      "stars": 4,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-19T20:56:44Z",
+      "updated_at": "2026-11-10T16:11:58Z",
+      "topics": [
+        "eeg",
+        "mne-python",
+        "neuroscience",
+        "reproducible-research"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 67,
+      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (FIF/MNE)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Preprocessing"
+        ],
+        "standards": [
+          "FIF/MNE"
+        ]
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-09-28T18:00:00+00:00",
+      "is_new": false,
+      "_score": 40.933,
+      "enriched": true,
+      "contributors": 2,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 6,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 0,
+      "size_kb": 343,
+      "open_issues": 0,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": false,
+        "health_pct": 57,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 4
+      },
+      "signals": {
+        "overall": 53,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 34,
+        "adoption": 14,
+        "team": 40,
+        "docs": 30
+      },
+      "owner": "emanueldellipaoli01-a11y",
+      "repo": "eeg-preprocessing-forensics",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
+      "matched_topics": [
+        "eeg",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "eeg",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": true,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.34,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": [
+        "mne"
+      ]
     },
     {
       "full_name": "rominadhm/DYNAMO",
@@ -14782,13 +14916,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 5,
+      "days_since_push": 6,
       "active": true,
       "community_active": true,
       "category": "Decoding & ML",
       "first_seen": "2026-12-06T18:00:00+00:00",
       "is_new": false,
-      "_score": 41.217,
+      "_score": 40.717,
       "enriched": true,
       "contributors": 3,
       "releases_count": 1,
@@ -14873,282 +15007,6 @@
         "protocol": 0.0,
         "privacy": 0.0,
         "runtime": 0.34,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "trendscenter/gift",
-      "html_url": "https://github.com/trendscenter/gift",
-      "description": "Group ICA/IVA software (MATLAB)",
-      "stars": 117,
-      "forks": 50,
-      "language": "MATLAB",
-      "pushed_at": "2026-12-19T20:05:28Z",
-      "updated_at": "2026-12-03T03:10:54Z",
-      "topics": [
-        "analyze",
-        "eeg",
-        "fmri",
-        "gifttoolbox",
-        "group-analysis",
-        "group-pca",
-        "ica",
-        "iva",
-        "matlab",
-        "nifti-1",
-        "nifti-2",
-        "nifti-gz"
-      ],
-      "license": null,
-      "has_license": false,
-      "brs": 40,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Preprocessing"
-        ],
-        "standards": []
-      },
-      "days_since_push": 0,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 40.636,
-      "enriched": true,
-      "contributors": 13,
-      "releases_count": 5,
-      "total_downloads": 242,
-      "latest_release_tag": "v4.0.6.0",
-      "latest_release_at": "2025-05-15T20:59:19Z",
-      "commits_52w": 167,
-      "activity_spark": [
-        7,
-        0,
-        2,
-        2,
-        1,
-        4,
-        9,
-        0,
-        10,
-        1,
-        1,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 8,
-      "size_kb": 682884,
-      "open_issues": 17,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": false,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 25,
-        "citation": false,
-        "security_policy": false,
-        "ci": false,
-        "count": 1
-      },
-      "signals": {
-        "overall": 70,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 89,
-        "adoption": 63,
-        "team": 85,
-        "docs": 40
-      },
-      "owner": "trendscenter",
-      "repo": "gift",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
-      "matched_topics": [
-        "eeg"
-      ],
-      "matched_keywords": [
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": true,
-        "unclear_license": false,
-        "no_recent_activity": true
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 4,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "Aneesh495/nocturne",
-      "html_url": "https://github.com/Aneesh495/nocturne",
-      "description": "Neural data research lab that tests whether models trained on spike recordings can recover the population dynamics that produced them",
-      "stars": 3,
-      "forks": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-19T17:11:33Z",
-      "updated_at": "2026-12-19T01:59:34Z",
-      "topics": [
-        "computational-neuroscience",
-        "neural-decoding"
-      ],
-      "license": "MIT",
-      "has_license": true,
-      "brs": 52,
-      "relevance_tier": "L2_NEURO_TERM",
-      "relevance_ledger": [
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (neural-decoding)",
-          "terms": 1
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro-anchored 'neural' phrase (e.g. neural interface/signal/decoding)",
-          "terms": 1
-        },
-        {
-          "points": 15,
-          "kind": "neuro",
-          "reason": "Neural context (neuroscience)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [],
-        "paradigm": [],
-        "signal_chain": [
-          "Decoding"
-        ],
-        "standards": []
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Decoding & ML",
-      "first_seen": "2026-11-12T18:00:00+00:00",
-      "is_new": false,
-      "_score": 40.253,
-      "enriched": true,
-      "contributors": 1,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 14,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        1,
-        6,
-        4,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 456,
-      "open_issues": 0,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": false,
-        "health_pct": 71,
-        "citation": true,
-        "security_policy": true,
-        "ci": true,
-        "count": 6
-      },
-      "signals": {
-        "overall": 56,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 47,
-        "adoption": 12,
-        "team": 20,
-        "docs": 70
-      },
-      "owner": "Aneesh495",
-      "repo": "nocturne",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (neural, neuro).",
-      "matched_topics": [
-        "neural-decoding"
-      ],
-      "matched_keywords": [
-        "neural",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
         "sdk": 0.0
       },
       "interop": []
@@ -16066,6 +15924,286 @@
       ]
     },
     {
+      "full_name": "Eelbrain/Eelbrain",
+      "html_url": "https://github.com/Eelbrain/Eelbrain",
+      "description": "",
+      "stars": 89,
+      "forks": 45,
+      "language": "Python",
+      "pushed_at": "2026-12-20T22:09:58Z",
+      "updated_at": "2026-12-14T00:17:14Z",
+      "topics": [
+        "anova",
+        "eeg",
+        "mass-univariate-analysis",
+        "meg",
+        "python",
+        "statistics",
+        "t-test"
+      ],
+      "license": "NOASSERTION",
+      "has_license": false,
+      "brs": 46,
+      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG, MEG)",
+          "terms": 2
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG",
+          "MEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 0,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 37.886,
+      "enriched": true,
+      "contributors": 32,
+      "releases_count": 30,
+      "total_downloads": 0,
+      "latest_release_tag": "v0.43.0b6",
+      "latest_release_at": "2026-11-23T10:20:04Z",
+      "commits_52w": 122,
+      "activity_spark": [
+        5,
+        0,
+        6,
+        14,
+        6,
+        2,
+        5,
+        5,
+        4,
+        8,
+        8,
+        1
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 4,
+      "size_kb": 24843,
+      "open_issues": 13,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 25,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 3
+      },
+      "signals": {
+        "overall": 67,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 84,
+        "adoption": 59,
+        "team": 100,
+        "docs": 0
+      },
+      "owner": "Eelbrain",
+      "repo": "Eelbrain",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg, meg).",
+      "matched_topics": [
+        "eeg",
+        "meg"
+      ],
+      "matched_keywords": [
+        "eeg"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": true,
+        "missing_license": false,
+        "unclear_license": true,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 1,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
+      "full_name": "yuxintian01/eeg-motor-imagery",
+      "html_url": "https://github.com/yuxintian01/eeg-motor-imagery",
+      "description": "A PyTorch loader for motor imagery EEG trials and an MNE example for visualising auditory and visual evoked responses.",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-19T17:29:37Z",
+      "updated_at": "2026-12-20T22:41:24Z",
+      "topics": [
+        "data-visualization",
+        "eeg",
+        "mne-python",
+        "motor-imagery",
+        "pytorch"
+      ],
+      "license": null,
+      "has_license": false,
+      "brs": 80,
+      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (FIF/MNE)",
+          "terms": 1
+        },
+        {
+          "points": 40,
+          "kind": "paradigm",
+          "reason": "BCI paradigm (Motor imagery)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [
+          "Motor imagery"
+        ],
+        "signal_chain": [],
+        "standards": [
+          "FIF/MNE"
+        ]
+      },
+      "days_since_push": 1,
+      "active": true,
+      "community_active": true,
+      "category": "Hardware & Acquisition",
+      "first_seen": "2026-12-19T18:00:00+00:00",
+      "is_new": true,
+      "_score": 37.628,
+      "enriched": true,
+      "contributors": 1,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 1,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 0,
+      "size_kb": 24,
+      "open_issues": 1,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": false,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 28,
+        "citation": false,
+        "security_policy": false,
+        "ci": false,
+        "count": 1
+      },
+      "signals": {
+        "overall": 34,
+        "basis": "enriched",
+        "badges": [
+          "actively-maintained"
+        ],
+        "license": 0,
+        "maintenance": 100,
+        "momentum": 12,
+        "adoption": 12,
+        "team": 20,
+        "docs": 40
+      },
+      "owner": "yuxintian01",
+      "repo": "eeg-motor-imagery",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
+      "matched_topics": [
+        "eeg"
+      ],
+      "matched_keywords": [
+        "eeg",
+        "motor imagery",
+        "motor-imagery"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": true,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": [
+        "mne"
+      ]
+    },
+    {
       "full_name": "Amirzamani1l/eegkit",
       "html_url": "https://github.com/Amirzamani1l/eegkit",
       "description": "EEG motor imagery classification toolkit with CSP, LDA, EEGNet and Pygame demo.",
@@ -16219,6 +16357,152 @@
       "interop": []
     },
     {
+      "full_name": "sccn/eegprep",
+      "html_url": "https://github.com/sccn/eegprep",
+      "description": "EEGPrep is an automated preprocessing tool for human EEG data built on a benchmarked EEGLAB pipeline",
+      "stars": 40,
+      "forks": 11,
+      "language": "Python",
+      "pushed_at": "2026-12-21T02:08:12Z",
+      "updated_at": "2026-12-21T00:12:29Z",
+      "topics": [
+        "asr",
+        "cleaner",
+        "eeg",
+        "eeglab",
+        "filtering",
+        "ica",
+        "iclabel",
+        "meeg",
+        "preprocessing"
+      ],
+      "license": "BSD-2-Clause",
+      "has_license": true,
+      "brs": 67,
+      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (EEGLAB)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "EEG"
+        ],
+        "paradigm": [],
+        "signal_chain": [
+          "Preprocessing"
+        ],
+        "standards": [
+          "EEGLAB"
+        ]
+      },
+      "days_since_push": 0,
+      "active": true,
+      "community_active": true,
+      "category": "Signal Processing",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 36.616,
+      "enriched": true,
+      "contributors": 17,
+      "releases_count": 6,
+      "total_downloads": 26,
+      "latest_release_tag": "v0.6.0",
+      "latest_release_at": "2026-12-20T20:11:33Z",
+      "commits_52w": 1330,
+      "activity_spark": [
+        19,
+        39,
+        9,
+        0,
+        19,
+        40,
+        36,
+        79,
+        338,
+        87,
+        42,
+        19
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 5,
+      "size_kb": 254262,
+      "open_issues": 62,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 37,
+        "citation": false,
+        "security_policy": false,
+        "ci": true,
+        "count": 3
+      },
+      "signals": {
+        "overall": 85,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 100,
+        "adoption": 51,
+        "team": 85,
+        "docs": 70
+      },
+      "owner": "sccn",
+      "repo": "eegprep",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
+      "matched_topics": [
+        "eeg"
+      ],
+      "matched_keywords": [
+        "eeg"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": 1,
+      "stars_delta_30d": 2,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.34,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": [
+        "eeglab"
+      ]
+    },
+    {
       "full_name": "BryceWDesign/SynapDrive-AI",
       "html_url": "https://github.com/BryceWDesign/SynapDrive-AI",
       "description": "Adaptive BCI research platform for personalized EEG decoding, active learning, representation discovery, calibration reduction & continual decoder adaptation. Integrates governed execution, uncertainty-based abstention, fault investigation,",
@@ -16270,13 +16554,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 19,
+      "days_since_push": 20,
       "active": true,
       "community_active": true,
       "category": "Decoding & ML",
       "first_seen": "2026-06-25T12:00:00+00:00",
       "is_new": false,
-      "_score": 36.593,
+      "_score": 36.093,
       "enriched": true,
       "contributors": 1,
       "releases_count": 0,
@@ -16363,299 +16647,6 @@
         "sdk": 0.0
       },
       "interop": []
-    },
-    {
-      "full_name": "sccn/eegprep",
-      "html_url": "https://github.com/sccn/eegprep",
-      "description": "EEGPrep is an automated preprocessing tool for human EEG data built on a benchmarked EEGLAB pipeline",
-      "stars": 39,
-      "forks": 11,
-      "language": "Python",
-      "pushed_at": "2026-12-20T21:05:26Z",
-      "updated_at": "2026-12-07T14:15:28Z",
-      "topics": [
-        "asr",
-        "cleaner",
-        "eeg",
-        "eeglab",
-        "filtering",
-        "ica",
-        "iclabel",
-        "meeg",
-        "preprocessing"
-      ],
-      "license": "BSD-2-Clause",
-      "has_license": true,
-      "brs": 67,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        },
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (EEGLAB)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Preprocessing"
-        ],
-        "standards": [
-          "EEGLAB"
-        ]
-      },
-      "days_since_push": 0,
-      "active": true,
-      "community_active": true,
-      "category": "Signal Processing",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 36.504,
-      "enriched": true,
-      "contributors": 17,
-      "releases_count": 6,
-      "total_downloads": 26,
-      "latest_release_tag": "v0.6.0",
-      "latest_release_at": "2026-12-20T20:11:33Z",
-      "commits_52w": 1326,
-      "activity_spark": [
-        19,
-        39,
-        9,
-        0,
-        19,
-        40,
-        36,
-        79,
-        338,
-        87,
-        42,
-        15
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 5,
-      "size_kb": 253797,
-      "open_issues": 56,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 37,
-        "citation": false,
-        "security_policy": false,
-        "ci": true,
-        "count": 3
-      },
-      "signals": {
-        "overall": 85,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 100,
-        "adoption": 51,
-        "team": 85,
-        "docs": 70
-      },
-      "owner": "sccn",
-      "repo": "eegprep",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
-      "matched_topics": [
-        "eeg"
-      ],
-      "matched_keywords": [
-        "eeg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": true
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 1,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.34,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": [
-        "eeglab"
-      ]
-    },
-    {
-      "full_name": "yuxintian01/eeg-motor-imagery",
-      "html_url": "https://github.com/yuxintian01/eeg-motor-imagery",
-      "description": "A PyTorch loader for motor imagery EEG trials and an MNE example for visualising auditory and visual evoked responses.",
-      "stars": 2,
-      "forks": 0,
-      "language": "Python",
-      "pushed_at": "2026-12-19T17:29:37Z",
-      "updated_at": "2026-12-19T17:32:29Z",
-      "topics": [
-        "data-visualization",
-        "eeg",
-        "mne-python",
-        "motor-imagery",
-        "pytorch"
-      ],
-      "license": null,
-      "has_license": false,
-      "brs": 80,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG)",
-          "terms": 1
-        },
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (FIF/MNE)",
-          "terms": 1
-        },
-        {
-          "points": 40,
-          "kind": "paradigm",
-          "reason": "BCI paradigm (Motor imagery)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG"
-        ],
-        "paradigm": [
-          "Motor imagery"
-        ],
-        "signal_chain": [],
-        "standards": [
-          "FIF/MNE"
-        ]
-      },
-      "days_since_push": 1,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-12-19T18:00:00+00:00",
-      "is_new": true,
-      "_score": 36.378,
-      "enriched": true,
-      "contributors": 1,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 1,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 24,
-      "open_issues": 0,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": false,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 28,
-        "citation": false,
-        "security_policy": false,
-        "ci": false,
-        "count": 1
-      },
-      "signals": {
-        "overall": 34,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained"
-        ],
-        "license": 0,
-        "maintenance": 100,
-        "momentum": 12,
-        "adoption": 10,
-        "team": 20,
-        "docs": 40
-      },
-      "owner": "yuxintian01",
-      "repo": "eeg-motor-imagery",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg).",
-      "matched_topics": [
-        "eeg"
-      ],
-      "matched_keywords": [
-        "eeg",
-        "motor imagery",
-        "motor-imagery"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": true,
-        "unclear_license": false,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": [
-        "mne"
-      ]
     },
     {
       "full_name": "cabibbz/awesome-intracortical-bci",
@@ -16982,62 +16973,106 @@
       "interop": []
     },
     {
-      "full_name": "ppsp-team/HyPyP",
-      "html_url": "https://github.com/ppsp-team/HyPyP",
-      "description": "The Hyperscanning Python Pipeline",
-      "stars": 103,
-      "forks": 48,
+      "full_name": "Carlos-abudpalacios/P300_speller",
+      "html_url": "https://github.com/Carlos-abudpalacios/P300_speller",
+      "description": "P300 BCI speller with word prediction (SmolLM2) and performance-based adaptation. EEG over LSL.",
+      "stars": 2,
+      "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-20T20:10:01Z",
-      "updated_at": "2026-12-18T21:59:46Z",
+      "pushed_at": "2026-12-15T23:29:05Z",
+      "updated_at": "2026-12-20T22:41:09Z",
       "topics": [
+        "bci",
+        "brain-computer-interface",
+        "brain-computer-interfaces",
         "eeg",
-        "fnirs",
-        "hyperscanning",
-        "meg",
-        "neuroscience"
+        "lab-streaming-layer",
+        "language-model",
+        "lsl",
+        "p300",
+        "p300-speller",
+        "psychopy",
+        "speller"
       ],
-      "license": "BSD-3-Clause",
+      "license": "MIT",
       "has_license": true,
-      "brs": 49,
-      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
+      "brs": 93,
+      "relevance_tier": "L4_EXPLICIT_BCI",
       "relevance_ledger": [
+        {
+          "points": 55,
+          "kind": "core",
+          "reason": "Explicit BCI topic (bci, brain-computer)",
+          "terms": 4
+        },
         {
           "points": 40,
           "kind": "modality",
-          "reason": "Acquisition modality (EEG, MEG, fNIRS)",
-          "terms": 3
+          "reason": "Acquisition modality (EEG)",
+          "terms": 1
+        },
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (LSL)",
+          "terms": 1
+        },
+        {
+          "points": 40,
+          "kind": "paradigm",
+          "reason": "BCI paradigm (P300)",
+          "terms": 1
         }
       ],
       "facets": {
         "modality": [
-          "EEG",
-          "MEG",
-          "fNIRS"
+          "EEG"
         ],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": []
+        "paradigm": [
+          "P300"
+        ],
+        "signal_chain": [
+          "Acquisition",
+          "Decoding",
+          "Application"
+        ],
+        "standards": [
+          "LSL"
+        ]
       },
-      "days_since_push": 0,
+      "days_since_push": 5,
       "active": true,
       "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 35.729,
+      "category": "Protocols & OS",
+      "first_seen": "2026-12-21T00:00:00+00:00",
+      "is_new": true,
+      "_score": 35.572,
       "enriched": true,
-      "contributors": 24,
-      "releases_count": 22,
-      "total_downloads": 20,
-      "latest_release_tag": "v0.6.2",
-      "latest_release_at": "2026-10-04T17:40:49Z",
-      "activity_pending": true,
+      "contributors": 1,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 4,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
       "funding_platforms": [],
       "funding_url": "",
-      "watchers": 6,
-      "size_kb": 148899,
-      "open_issues": 32,
+      "watchers": 0,
+      "size_kb": 87,
+      "open_issues": 1,
       "homepage": "",
       "archived": false,
       "disabled": false,
@@ -17046,184 +17081,41 @@
         "readme": true,
         "contributing": false,
         "code_of_conduct": false,
-        "health_pct": 37,
-        "citation": false,
+        "health_pct": 42,
+        "citation": true,
         "security_policy": false,
-        "ci": true,
+        "ci": false,
         "count": 3
       },
       "signals": {
-        "overall": 85,
-        "basis": "partial",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "adoption": 67,
-        "team": 85,
-        "docs": 70
-      },
-      "owner": "ppsp-team",
-      "repo": "HyPyP",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg, meg).",
-      "matched_topics": [
-        "eeg",
-        "fnirs",
-        "meg",
-        "neuroscience"
-      ],
-      "matched_keywords": [
-        "eeg",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": true
-      },
-      "stars_delta_7d": -1,
-      "stars_delta_30d": -1,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "stanczykwyatt/brainhound",
-      "html_url": "https://github.com/stanczykwyatt/brainhound",
-      "description": "Search and read public neuroscience data from your coding agent: DANDI, OpenNeuro, NeuroMorpho, Allen and BrainGlobe. Reads NWB files remotely, with a license and citation for every dataset. MCP server, CLI and skills.",
-      "stars": 3,
-      "forks": 0,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-08T21:13:34Z",
-      "updated_at": "2026-12-04T14:01:30Z",
-      "topics": [
-        "agent-skills",
-        "allen-brain-atlas",
-        "bids",
-        "brainglobe",
-        "claude-code",
-        "cli",
-        "codex",
-        "dandi",
-        "electrophysiology",
-        "hdf5",
-        "mcp",
-        "mcp-server"
-      ],
-      "license": "MIT",
-      "has_license": true,
-      "brs": 63,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 45,
-          "kind": "standard",
-          "reason": "Field standard/format (BIDS, NWB)",
-          "terms": 2
-        },
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (electrophysiology)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": [
-          "BIDS",
-          "NWB"
-        ]
-      },
-      "days_since_push": 11,
-      "active": true,
-      "community_active": true,
-      "category": "Protocols & OS",
-      "first_seen": "2026-11-20T18:00:00+00:00",
-      "is_new": false,
-      "_score": 35.438,
-      "enriched": true,
-      "contributors": 2,
-      "releases_count": 1,
-      "total_downloads": 0,
-      "latest_release_tag": "v0.1.0",
-      "latest_release_at": "2026-11-03T06:50:23Z",
-      "commits_52w": 7,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        6,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 1525,
-      "open_issues": 0,
-      "homepage": "https://stanczykwyatt.github.io/brainhound/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": false,
-        "health_pct": 85,
-        "citation": false,
-        "security_policy": true,
-        "ci": true,
-        "count": 5
-      },
-      "signals": {
-        "overall": 57,
+        "overall": 52,
         "basis": "enriched",
         "badges": [
           "osi-licensed",
-          "actively-maintained",
-          "has-releases"
+          "actively-maintained"
         ],
         "license": 100,
-        "maintenance": 85,
-        "momentum": 36,
-        "adoption": 14,
-        "team": 40,
-        "docs": 100
+        "maintenance": 100,
+        "momentum": 28,
+        "adoption": 10,
+        "team": 20,
+        "docs": 70
       },
-      "owner": "stanczykwyatt",
-      "repo": "brainhound",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (neuro).",
+      "owner": "Carlos-abudpalacios",
+      "repo": "P300_speller",
+      "evidence_tier": "L3_EXPLICIT_BCI",
+      "inclusion_reason": "Explicit BCI topic (bci, brain-computer-interface, brain-computer-interfaces).",
       "matched_topics": [
-        "electrophysiology"
+        "bci",
+        "brain-computer-interface",
+        "brain-computer-interfaces",
+        "eeg"
       ],
       "matched_keywords": [
-        "electrophysiolog",
-        "neuro"
+        "bci",
+        "brain-computer",
+        "eeg",
+        "p300"
       ],
       "quality_flags": {
         "possible_false_positive": false,
@@ -17239,13 +17131,13 @@
       "axon_relevance": {
         "acquisition": 0.0,
         "signal_pipeline": 0.0,
-        "protocol": 0.0,
+        "protocol": 0.68,
         "privacy": 0.0,
         "runtime": 0.0,
         "sdk": 0.0
       },
       "interop": [
-        "bids"
+        "lsl"
       ]
     },
     {
@@ -17387,6 +17279,289 @@
         "arduino",
         "esp32"
       ]
+    },
+    {
+      "full_name": "stanczykwyatt/brainhound",
+      "html_url": "https://github.com/stanczykwyatt/brainhound",
+      "description": "Search and read public neuroscience data from your coding agent: DANDI, OpenNeuro, NeuroMorpho, Allen and BrainGlobe. Reads NWB files remotely, with a license and citation for every dataset. MCP server, CLI and skills.",
+      "stars": 3,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-08T21:13:34Z",
+      "updated_at": "2026-12-04T14:01:30Z",
+      "topics": [
+        "agent-skills",
+        "allen-brain-atlas",
+        "bids",
+        "brainglobe",
+        "claude-code",
+        "cli",
+        "codex",
+        "dandi",
+        "electrophysiology",
+        "hdf5",
+        "mcp",
+        "mcp-server"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 63,
+      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
+      "relevance_ledger": [
+        {
+          "points": 45,
+          "kind": "standard",
+          "reason": "Field standard/format (BIDS, NWB)",
+          "terms": 2
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (electrophysiology)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": [
+          "BIDS",
+          "NWB"
+        ]
+      },
+      "days_since_push": 12,
+      "active": true,
+      "community_active": true,
+      "category": "Protocols & OS",
+      "first_seen": "2026-11-20T18:00:00+00:00",
+      "is_new": false,
+      "_score": 34.938,
+      "enriched": true,
+      "contributors": 2,
+      "releases_count": 1,
+      "total_downloads": 0,
+      "latest_release_tag": "v0.1.0",
+      "latest_release_at": "2026-11-03T06:50:23Z",
+      "commits_52w": 7,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 0,
+      "size_kb": 1525,
+      "open_issues": 0,
+      "homepage": "https://stanczykwyatt.github.io/brainhound/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": false,
+        "health_pct": 85,
+        "citation": false,
+        "security_policy": true,
+        "ci": true,
+        "count": 5
+      },
+      "signals": {
+        "overall": 57,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases"
+        ],
+        "license": 100,
+        "maintenance": 85,
+        "momentum": 36,
+        "adoption": 14,
+        "team": 40,
+        "docs": 100
+      },
+      "owner": "stanczykwyatt",
+      "repo": "brainhound",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (neuro).",
+      "matched_topics": [
+        "electrophysiology"
+      ],
+      "matched_keywords": [
+        "electrophysiolog",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": [
+        "bids"
+      ]
+    },
+    {
+      "full_name": "jniediek/combinato",
+      "html_url": "https://github.com/jniediek/combinato",
+      "description": "Automatic spike sorting, cluster visualization, spike sorting GUIs",
+      "stars": 50,
+      "forks": 25,
+      "language": "Python",
+      "pushed_at": "2026-11-12T09:06:43Z",
+      "updated_at": "2026-11-12T10:06:47Z",
+      "topics": [
+        "electrophysiology",
+        "neuroscience",
+        "spike-sorting"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 55,
+      "relevance_tier": "L3_MODALITY_OR_PARADIGM",
+      "relevance_ledger": [
+        {
+          "points": 40,
+          "kind": "modality",
+          "reason": "Acquisition modality (spikes/LFP)",
+          "terms": 1
+        },
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (electrophysiology)",
+          "terms": 1
+        }
+      ],
+      "facets": {
+        "modality": [
+          "spikes/LFP"
+        ],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 38,
+      "active": false,
+      "community_active": false,
+      "category": "Other",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 34.877,
+      "enriched": true,
+      "contributors": 14,
+      "releases_count": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "",
+      "latest_release_at": "",
+      "commits_52w": 4,
+      "activity_spark": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 14,
+      "size_kb": 1703,
+      "open_issues": 20,
+      "homepage": "",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": false,
+        "code_of_conduct": false,
+        "health_pct": 42,
+        "citation": false,
+        "security_policy": false,
+        "ci": false,
+        "count": 2
+      },
+      "signals": {
+        "overall": 59,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 65,
+        "momentum": 28,
+        "adoption": 34,
+        "team": 85,
+        "docs": 70
+      },
+      "owner": "jniediek",
+      "repo": "combinato",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (spike-sorting).",
+      "matched_topics": [
+        "electrophysiology",
+        "neuroscience",
+        "spike-sorting"
+      ],
+      "matched_keywords": [
+        "electrophysiolog",
+        "neuro",
+        "spike sorting",
+        "spike-sorting"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": false
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 0,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
     },
     {
       "full_name": "vlawhern/arl-eegmodels",
@@ -17533,6 +17708,146 @@
       "interop": []
     },
     {
+      "full_name": "HNXJ/jaxfne",
+      "html_url": "https://github.com/HNXJ/jaxfne",
+      "description": "An agent-integrated toolbox for biophysical source-field neural modeling and simulation in JAX",
+      "stars": 5,
+      "forks": 1,
+      "language": "Python",
+      "pushed_at": "2026-12-21T04:34:22Z",
+      "updated_at": "2026-12-10T21:26:30Z",
+      "topics": [
+        "biophysics",
+        "differential-equations",
+        "electromagnetic-simulation",
+        "electrophysiology",
+        "jax",
+        "neurobiology",
+        "neurophysiology",
+        "neuroscience"
+      ],
+      "license": "MIT",
+      "has_license": true,
+      "brs": 41,
+      "relevance_tier": "L2_NEURO_TERM",
+      "relevance_ledger": [
+        {
+          "points": 25,
+          "kind": "neuro",
+          "reason": "Neuro term (electrophysiology)",
+          "terms": 1
+        },
+        {
+          "points": 15,
+          "kind": "neuro",
+          "reason": "Neural context (neurophysiology, neuroscience)",
+          "terms": 2
+        }
+      ],
+      "facets": {
+        "modality": [],
+        "paradigm": [],
+        "signal_chain": [],
+        "standards": []
+      },
+      "days_since_push": 0,
+      "active": true,
+      "community_active": true,
+      "category": "Other",
+      "first_seen": "2026-07-02T00:00:00+00:00",
+      "is_new": false,
+      "_score": 32.808,
+      "enriched": true,
+      "contributors": 6,
+      "releases_count": 52,
+      "total_downloads": 42,
+      "latest_release_tag": "v0.5.17",
+      "latest_release_at": "2026-12-17T00:46:11Z",
+      "commits_52w": 3817,
+      "activity_spark": [
+        135,
+        398,
+        215,
+        272,
+        189,
+        59,
+        153,
+        178,
+        171,
+        114,
+        88,
+        0
+      ],
+      "funding_platforms": [],
+      "funding_url": "",
+      "watchers": 2,
+      "size_kb": 358921,
+      "open_issues": 0,
+      "homepage": "https://jaxfne.readthedocs.io/",
+      "archived": false,
+      "disabled": false,
+      "foundation": {
+        "license_file": true,
+        "readme": true,
+        "contributing": true,
+        "code_of_conduct": true,
+        "health_pct": 85,
+        "citation": true,
+        "security_policy": false,
+        "ci": true,
+        "count": 6
+      },
+      "signals": {
+        "overall": 84,
+        "basis": "enriched",
+        "badges": [
+          "osi-licensed",
+          "actively-maintained",
+          "has-releases",
+          "multi-contributor"
+        ],
+        "license": 100,
+        "maintenance": 100,
+        "momentum": 100,
+        "adoption": 44,
+        "team": 70,
+        "docs": 100
+      },
+      "owner": "HNXJ",
+      "repo": "jaxfne",
+      "evidence_tier": "L2_NEURAL_SIGNAL",
+      "inclusion_reason": "Neural-signal topic or keyword (neural, neuro).",
+      "matched_topics": [
+        "electrophysiology",
+        "neuroscience"
+      ],
+      "matched_keywords": [
+        "electrophysiolog",
+        "neural",
+        "neuro"
+      ],
+      "quality_flags": {
+        "possible_false_positive": false,
+        "low_metadata": false,
+        "missing_license": false,
+        "unclear_license": false,
+        "no_recent_activity": true
+      },
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 2,
+      "rising": false,
+      "falling": false,
+      "axon_relevance": {
+        "acquisition": 0.0,
+        "signal_pipeline": 0.0,
+        "protocol": 0.0,
+        "privacy": 0.0,
+        "runtime": 0.0,
+        "sdk": 0.0
+      },
+      "interop": []
+    },
+    {
       "full_name": "Larryzpl123/flyvis-separability",
       "html_url": "https://github.com/Larryzpl123/flyvis-separability",
       "description": "Does a classifier-free separability index track real decodability? Validated against ground-truth lesions in connectome-constrained models of the Drosophila visual system.",
@@ -17584,13 +17899,13 @@
         ],
         "standards": []
       },
-      "days_since_push": 15,
+      "days_since_push": 16,
       "active": true,
       "community_active": true,
       "category": "Decoding & ML",
       "first_seen": "2026-09-18T18:00:00+00:00",
       "is_new": false,
-      "_score": 33.253,
+      "_score": 32.753,
       "enriched": true,
       "contributors": 1,
       "releases_count": 0,
@@ -17676,288 +17991,6 @@
         "sdk": 0.0
       },
       "interop": []
-    },
-    {
-      "full_name": "HNXJ/jaxfne",
-      "html_url": "https://github.com/HNXJ/jaxfne",
-      "description": "An agent-integrated toolbox for biophysical source-field neural modeling and simulation in JAX",
-      "stars": 5,
-      "forks": 1,
-      "language": "Python",
-      "pushed_at": "2026-12-20T21:31:31Z",
-      "updated_at": "2026-12-10T21:26:30Z",
-      "topics": [
-        "biophysics",
-        "differential-equations",
-        "electromagnetic-simulation",
-        "electrophysiology",
-        "jax",
-        "neurobiology",
-        "neurophysiology",
-        "neuroscience"
-      ],
-      "license": "MIT",
-      "has_license": true,
-      "brs": 41,
-      "relevance_tier": "L2_NEURO_TERM",
-      "relevance_ledger": [
-        {
-          "points": 25,
-          "kind": "neuro",
-          "reason": "Neuro term (electrophysiology)",
-          "terms": 1
-        },
-        {
-          "points": 15,
-          "kind": "neuro",
-          "reason": "Neural context (neurophysiology, neuroscience)",
-          "terms": 2
-        }
-      ],
-      "facets": {
-        "modality": [],
-        "paradigm": [],
-        "signal_chain": [],
-        "standards": []
-      },
-      "days_since_push": 0,
-      "active": true,
-      "community_active": true,
-      "category": "Other",
-      "first_seen": "2026-07-02T00:00:00+00:00",
-      "is_new": false,
-      "_score": 32.808,
-      "enriched": true,
-      "contributors": 6,
-      "releases_count": 52,
-      "total_downloads": 42,
-      "latest_release_tag": "v0.5.17",
-      "latest_release_at": "2026-12-17T00:46:11Z",
-      "commits_52w": 3817,
-      "activity_spark": [
-        135,
-        398,
-        215,
-        272,
-        189,
-        59,
-        153,
-        178,
-        171,
-        114,
-        88,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 2,
-      "size_kb": 358705,
-      "open_issues": 0,
-      "homepage": "https://jaxfne.readthedocs.io/",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": true,
-        "code_of_conduct": true,
-        "health_pct": 85,
-        "citation": true,
-        "security_policy": false,
-        "ci": true,
-        "count": 6
-      },
-      "signals": {
-        "overall": 84,
-        "basis": "enriched",
-        "badges": [
-          "osi-licensed",
-          "actively-maintained",
-          "has-releases",
-          "multi-contributor"
-        ],
-        "license": 100,
-        "maintenance": 100,
-        "momentum": 100,
-        "adoption": 44,
-        "team": 70,
-        "docs": 100
-      },
-      "owner": "HNXJ",
-      "repo": "jaxfne",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (neural, neuro).",
-      "matched_topics": [
-        "electrophysiology",
-        "neuroscience"
-      ],
-      "matched_keywords": [
-        "electrophysiolog",
-        "neural",
-        "neuro"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": false,
-        "no_recent_activity": true
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 2,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.0,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": []
-    },
-    {
-      "full_name": "alcmaeon-labs/alcmaeon-one",
-      "html_url": "https://github.com/alcmaeon-labs/alcmaeon-one",
-      "description": "Wireless 8-channel EEG/EMG/ECG board: ADS1299, ESP32-S3, Bluetooth, Wi-Fi, microSD, LiPo",
-      "stars": 5,
-      "forks": 0,
-      "language": "",
-      "pushed_at": "2026-12-02T22:24:15Z",
-      "updated_at": "2026-12-04T02:12:15Z",
-      "topics": [
-        "ads1299",
-        "biosignals",
-        "eeg",
-        "emg",
-        "esp32",
-        "open-hardware"
-      ],
-      "license": "NOASSERTION",
-      "has_license": false,
-      "brs": 70,
-      "relevance_tier": "L3_STANDARD_OR_HARDWARE",
-      "relevance_ledger": [
-        {
-          "points": 40,
-          "kind": "modality",
-          "reason": "Acquisition modality (EEG, EMG)",
-          "terms": 2
-        },
-        {
-          "points": 45,
-          "kind": "hardware",
-          "reason": "Named BCI hardware (ads1299)",
-          "terms": 1
-        }
-      ],
-      "facets": {
-        "modality": [
-          "EEG",
-          "EMG"
-        ],
-        "paradigm": [],
-        "signal_chain": [
-          "Acquisition"
-        ],
-        "standards": []
-      },
-      "days_since_push": 17,
-      "active": true,
-      "community_active": true,
-      "category": "Hardware & Acquisition",
-      "first_seen": "2026-12-03T12:00:00+00:00",
-      "is_new": false,
-      "_score": 31.917,
-      "enriched": true,
-      "contributors": 1,
-      "releases_count": 0,
-      "total_downloads": 0,
-      "latest_release_tag": "",
-      "latest_release_at": "",
-      "commits_52w": 2,
-      "activity_spark": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0
-      ],
-      "funding_platforms": [],
-      "funding_url": "",
-      "watchers": 0,
-      "size_kb": 2867,
-      "open_issues": 1,
-      "homepage": "",
-      "archived": false,
-      "disabled": false,
-      "foundation": {
-        "license_file": true,
-        "readme": true,
-        "contributing": false,
-        "code_of_conduct": false,
-        "health_pct": 37,
-        "citation": false,
-        "security_policy": false,
-        "ci": false,
-        "count": 2
-      },
-      "signals": {
-        "overall": 33,
-        "basis": "enriched",
-        "badges": [
-          "actively-maintained"
-        ],
-        "license": 0,
-        "maintenance": 85,
-        "momentum": 19,
-        "adoption": 16,
-        "team": 20,
-        "docs": 40
-      },
-      "owner": "alcmaeon-labs",
-      "repo": "alcmaeon-one",
-      "evidence_tier": "L2_NEURAL_SIGNAL",
-      "inclusion_reason": "Neural-signal topic or keyword (eeg, emg).",
-      "matched_topics": [
-        "eeg",
-        "emg"
-      ],
-      "matched_keywords": [
-        "eeg",
-        "emg"
-      ],
-      "quality_flags": {
-        "possible_false_positive": false,
-        "low_metadata": false,
-        "missing_license": false,
-        "unclear_license": true,
-        "no_recent_activity": false
-      },
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 0,
-      "rising": false,
-      "falling": false,
-      "axon_relevance": {
-        "acquisition": 0.68,
-        "signal_pipeline": 0.0,
-        "protocol": 0.0,
-        "privacy": 0.0,
-        "runtime": 0.0,
-        "sdk": 0.0
-      },
-      "interop": [
-        "ads1299",
-        "esp32"
-      ]
     }
   ],
   "builders": [
@@ -17968,8 +18001,8 @@
       "total_stars": 3856,
       "active_projects_30d": 3,
       "projects": [
-        "mne-tools/mne-python",
         "mne-tools/mne-cpp",
+        "mne-tools/mne-python",
         "mne-tools/mne-denoise"
       ],
       "top_categories": [
@@ -18008,7 +18041,7 @@
       "owner": "sccn",
       "html_url": "https://github.com/sccn",
       "project_count": 3,
-      "total_stars": 1047,
+      "total_stars": 1048,
       "active_projects_30d": 3,
       "projects": [
         "sccn/liblsl",
@@ -18027,6 +18060,25 @@
       ],
       "owner_type": "Organization",
       "followers": 234
+    },
+    {
+      "owner": "pyRiemann",
+      "html_url": "https://github.com/pyRiemann",
+      "project_count": 2,
+      "total_stars": 818,
+      "active_projects_30d": 2,
+      "projects": [
+        "pyRiemann/pyRiemann",
+        "pyRiemann/pyRiemann-qiskit"
+      ],
+      "top_categories": [
+        "Decoding & ML"
+      ],
+      "top_languages": [
+        "Python"
+      ],
+      "owner_type": "Organization",
+      "followers": 31
     },
     {
       "owner": "gtec-neurotechnology",
@@ -18050,25 +18102,6 @@
       ],
       "owner_type": "Organization",
       "followers": 12
-    },
-    {
-      "owner": "eegdash",
-      "html_url": "https://github.com/eegdash",
-      "project_count": 2,
-      "total_stars": 101,
-      "active_projects_30d": 2,
-      "projects": [
-        "eegdash/EEGDash",
-        "eegdash/eegdash-corpus"
-      ],
-      "top_categories": [
-        "Decoding & ML"
-      ],
-      "top_languages": [
-        "Python"
-      ],
-      "owner_type": "Organization",
-      "followers": 9
     },
     {
       "owner": "dipterix",
@@ -18174,7 +18207,7 @@
         "Python"
       ],
       "owner_type": "User",
-      "followers": 194
+      "followers": 195
     }
   ]
 }
